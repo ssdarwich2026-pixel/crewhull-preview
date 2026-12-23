@@ -153,9 +153,15 @@ Once a champion is crowned, the work moves through three lanes:
 
 ## 9. Pricing idea (reserved)
 
-Planned, not for sale in this preview: **one-time fee, no subscription —
-founder $49 / standard $149 — updates free for 2 years.** Commercial use
-would require a paid CrewHull licence; see [LICENSE](LICENSE).
+Planned, not for sale in this preview: **CrewHull 2.0 free-but-earned**
+(grandfathered free under its licence, never crippled to sell the
+paid version); **CrewHull 3.0 the first paid release — one-time fee,
+no subscription, founder $49 / standard $149, updates free for
+2 years from purchase.** Commercial use would require a paid
+CrewHull licence; see [LICENSE](LICENSE).
+Use and borrow — not own: ownership, the CrewHull name, and all
+rights not expressly granted stay with the CrewHull rights holder,
+and a founder-lock claim is a price lock only.
 
 ## Known limit: Fat drive verification
 

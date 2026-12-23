@@ -45,6 +45,14 @@ in the issue.
 - No personal information. No emails, phone numbers, addresses,
   passwords, codes, or account details in issues or patches.
 - Respect the license. This preview is source-available under a draft
-  license (see [LICENSE](LICENSE)) — not MIT. Contributions are
-  offered for use in CrewHull under that same preview arrangement;
-  commercial rights are not granted by contributing.
+  license (see [LICENSE](LICENSE)) — not MIT. Commercial rights are
+  not granted by contributing.
+
+By submitting a contribution you grant the CrewHull rights holder a
+perpetual, worldwide, royalty-free licence to use, reproduce, modify,
+and sublicense your contribution as part of CrewHull, and you confirm
+you have the right to grant it. You retain copyright in your
+contribution; contributing grants you no commercial, ownership, or
+operating rights in CrewHull. For core patches, the rights holder
+may ask you to sign a written copyright assignment option so title
+stays clean; no assignment happens without your signed agreement.

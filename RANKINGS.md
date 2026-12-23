@@ -64,6 +64,11 @@ Whole-system capability, in rank order:
 | 13 | Wick alone | 96 | Assessed (single agent, no crew system around it) |
 | 14 | Open-source brains alone | 95 | Assessed (models alone, no crew system around them) |
 
+**Uncertainty: ±3–4 points.** 116 vs 114 is inside that uncertainty
+and is **not a claim CrewHull beats Claude Ultra**; do not quote the
+table that way. These boards are separate from any pricing or
+founder-lock terms, which live in FOUNDER-LOCK.md.
+
 **Thin / Hybrid / Fat** are the three fit modes of the one CrewHull
 product (see README): the installer fit-checks the customer's machine and
 recommends a mode; the customer elects or overrides. Their scores here are
@@ -123,22 +128,30 @@ silicon, and this board does not pretend otherwise.
 
 ---
 
-## The flip: #1 system, last chipmaker
+## The flip: top of our system board, last chipmaker
 
 Put the two boards side by side and the picture flips:
 
-- **Board 1 (systems): we are #1** — 116, ahead of Claude Ultra (114),
+- **Board 1 (systems): we score 116 on our own internal assessment,
+  inside a 112–116 top cluster (±3–4 uncertainty)** — ahead of Claude Ultra (114) on that ruler,
   Gemini Ultra and ChatGPT Pro (113), and Muse Maximum (112).
 - **Board 2 (chipmakers): we are last** — 61.5, behind Intel (81.5) and
   far behind Nvidia (119).
+
+The Board 1 gap at the top (116 vs 114) is inside the stated
+uncertainty and is **not** a claim that CrewHull beats Claude Ultra
+or any other named system; do not quote it that way. The owner
+decided on 2026-12-23 that these boards stay with this softened
+uncertainty wording.
 
 Both can be true at once because the boards measure different things.
 Board 2 measures the engine block; Board 1 measures the whole vehicle,
 crew, map, and pit discipline included. Our advantage, on our own
 assessment, is architectural — orchestration, memory/ledger, routing, and
 verification wrapped around models whose raw IQ (34–35/45) is *below* the
-giants' (40–41/45). Weak silicon plus a strong system beats, on this
-assessment, strong silicon with a thinner system around it. That is a
+giants' (40–41/45). On this internal assessment, a strong system around modest
+compute scores ahead of stronger silicon with a thinner system
+around it. That is our rubric's judgement, not a benchmark result. That is a
 claim about system design, not about chips, and it remains subject to
 blind proof (see Limits).
 
@@ -192,7 +205,8 @@ Read these carefully:
 
 ## One-line summary
 
-**#1 as a system (116), last as a chipmaker (61.5), behind on raw IQ
+**116 as a system on our internal assessment (112–116 top cluster,
+±3–4), last as a chipmaker (61.5), behind on raw IQ
 (34–35 vs the giants' 40–41) — the system, not the silicon or the raw
 model, is the claimed edge, and the modelled figures are projections
 awaiting blind proof.**

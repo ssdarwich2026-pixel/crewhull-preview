@@ -31,8 +31,10 @@ Your crew. Your computer. One licence, no seat fees.
 > weights are published with this card, nothing here is a live hosted
 > service, and modelled/design scores are labelled as such throughout.
 > The licence is **custom and still in draft** (`license: other` above) —
-> see [Licence](#licence-draft). Do not treat this card as a grant of
-> rights.
+> see [Licence](#licence-draft). Rights in this preview are granted only
+> as stated in LICENSE (personal, evaluation, and noncommercial use;
+> sharing of unmodified copies with the licence attached). This card
+> grants no additional rights.
 
 ## Summary
 
@@ -48,7 +50,10 @@ The claimed edge is the system, not the silicon and not raw model IQ:
 on our own internal assessment the running system scores **116/150**,
 while the models inside it score **34–35/45 raw IQ** against the frontier
 giants' **40–41/45**, and our compute platform scores **61.5/150 — last**
-on the chipmaker board. Full boards and caveats: [Rankings](#rankings)
+on the chipmaker board. The 116 vs 114 top-of-board gap is inside
+the stated uncertainty and is **not** a claim that CrewHull beats
+Claude Ultra or any other named system; do not quote it that way.
+Full boards and caveats: [Rankings](#rankings)
 below and `RANKINGS.md` in the repository.
 
 ## Specifications
@@ -61,9 +66,10 @@ below and `RANKINGS.md` in the repository.
 | Fat requirements | Greyed out unless a **1 TB drive** and a **big-RAM host** are present |
 | Mode switching | Election changeable later; no lost cards, memory, or work |
 | System components | Models + specialised assistants + persistent ledger/memory + routing + verification (producer ≠ verifier) |
-| Pricing shape | One-time fee, no subscription; updates free up to 2 years (see README / licence draft for current terms) |
+| Pricing shape | 2.0 planned free-but-earned; 3.0 planned first paid release, one-time fee, no subscription, updates free 2 years from purchase (see README / licence draft for current terms) |
 | Weights | **None published with this card.** This is a system card, not a weight release |
-| Status | Public preview / shadow. Not a live hosted service; see [Shadow limits](#shadow-limits) |
+| Ownership | Use and borrow — not own. Copyright and CrewHull name retained by the rights holder; no trademark grant; commercial/resale/hosted use requires a paid licence. Crown jewels (real cards, ledger, sealed tests, teacher brains, judgement) are not in this preview; sample data is synthetic |
+| Status | Public Preview update 2026-12-23 / shadow. Runnable offline demo (`python3 demo.py`); first pilot blocked at a memory gate, not run; nothing EARNED; multiplier claim PENDING. Not a live hosted service; see STATUS.md and [Shadow limits](#shadow-limits) |
 
 Specifications above mirror the README summary. Where the README and this
 card ever differ, the README in the repository governs and this card
@@ -96,6 +102,10 @@ modelled pairings, is in `RANKINGS.md`.
 | 13 | Wick alone | 96 | Assessed |
 | 14 | Open-source brains alone | 95 | Assessed |
 
+**Uncertainty: ±3–4 points.** 116 vs 114 is inside that uncertainty
+and is not a claim CrewHull beats Claude Ultra; do not quote the
+table that way. Boards are separate from pricing/founder terms.
+
 **Raw IQ (separate ruler, /45):** giants **40–41** vs ours **34–35**.
 The giants keep the raw-IQ crown; the system score does not come from
 out-reasoning them model-for-model.
@@ -116,7 +126,10 @@ out-reasoning them model-for-model.
 
 ### The flip
 
-**#1 system, last chipmaker.** Board 1 measures the whole working system;
+**#1 system, last chipmaker** (116 vs 114 at the top is inside the
+stated uncertainty — not a claim CrewHull beats Claude Ultra or any
+other named system; do not quote it that way). Board 1 measures the
+whole working system;
 Board 2 measures the compute platform underneath it. Our assessed
 advantage is architectural (assistants, ledger, routing, verification)
 around models with lower raw IQ, running on a weak compute platform.
@@ -131,9 +144,10 @@ modelled, none measured live, no partnership or endorsement claimed**:
   `license_name: crewhull-custom-draft`, because the licence is a
   **custom draft**, not a standard open-source licence.
 - The draft licence text lives in the repository as `LICENSE`
-  (see `license_link` in the frontmatter). Until a final licence is
-  published there, **no rights are granted by this card**: no use,
-  copying, redistribution, or commercial use should be assumed.
+  (see `license_link` in the frontmatter). Rights in this preview are
+  granted only as stated in LICENSE (personal, evaluation, and
+  noncommercial use; sharing of unmodified copies with the licence
+  attached). This card grants no additional rights.
 - Product shape under the draft: one product / one licence, one-time fee,
   no subscription, updates free up to 2 years. Final terms are whatever
   the published licence says, not this summary.
@@ -166,8 +180,8 @@ modelled, none measured live, no partnership or endorsement claimed**:
 - **Intended:** evaluation of the system design, the fit-mode installer
   concept, and the rankings methodology as presented in the repository.
 - **Out of scope:** treating modelled scores as benchmark results;
-  quoting any `~` figure without the word "modelled"; assuming a licence
-  grant from this card; assuming a live service, hosted endpoint, or
+  quoting any `~` figure without the word "modelled"; assuming any
+  licence grant beyond LICENSE; assuming a live service, hosted endpoint, or
   downloadable weights exist.
 
 ## Citation

@@ -1,9 +1,25 @@
 CrewHull Public Preview License — DRAFT
 
-This is a DRAFT, source-available preview license. It is not final,
-it has not been reviewed as a finished legal instrument, and it is
-not legal advice. A counsel gate applies: this text must pass legal
-counsel review before any live or paid release relies on it.
+Copyright © 2026 CrewHull rights holder. All rights reserved except
+as expressly granted below.
+
+Use and borrow — not own. You may use and borrow this preview for
+personal, evaluation, and noncommercial purposes under this preview
+licence. Ownership stays with the CrewHull rights holder: no
+ownership is transferred to you, no trademark or name rights are
+granted, and commercial, resale, or hosted use requires a paid
+CrewHull licence. All other rights are reserved. Thank you for
+respecting the work that went into it.
+
+[Rights holder to be named before any live or paid release: this
+draft uses "CrewHull rights holder" as a placeholder. No holder or
+entity is named or implied by this staged draft.]
+
+This is a DRAFT, source-available preview license. It is not final
+and it is not legal advice. It has had internal counsel review
+(in-house issue-spotting, not licensed attorneys); external counsel
+review is still pending and must clear final text before any live
+or paid release relies on it.
 
 This is NOT the MIT License, and it is not any other permissive
 open-source license. No rights are granted except as stated below.
@@ -18,6 +34,18 @@ open-source license. No rights are granted except as stated below.
    You may share unmodified copies for those same purposes, provided
    this license and the copyright notice travel with the copy.
 
+   "Use and borrow" means the rights in this section only.
+
+   "Noncommercial" means not primarily intended for or directed
+   toward commercial advantage or monetary compensation, and not
+   internal use by a business except evaluation of whether to seek
+   a paid licence. Evaluation does not include production use,
+   internal or otherwise.
+
+   No right to create derivative works is granted except private
+   modification for your own personal/evaluation use; distribution
+   of modified copies requires a paid licence.
+
 2. What requires a paid CrewHull licence
 
    The following require a paid CrewHull licence, on terms offered
@@ -25,18 +53,36 @@ open-source license. No rights are granted except as stated below.
    - commercial use of any kind,
    - resale, rental, or paid redistribution,
    - offering CrewHull, or a work built on it, as a hosted service
-     or as part of a paid product or service.
+     or as part of a paid product or service,
+   - operating CrewHull, or a copy or derivative of it, for others
+     for payment or as part of a business,
+   - using this preview material to train, distill, or build a
+     competing crew, assistant roster, or hosted service that
+     replicates CrewHull.
 
    Nothing in this preview grants those rights, and nothing in this
-   preview is an offer to sell them today.
+   preview is an offer to sell them today. No ownership, intellectual
+   property, operating rights, or sublicensing rights are transferred
+   by downloading, using, evaluating, or registering a founder-lock
+   claim for this preview. A founder lock, if published, is a price
+   lock only. If you breach this licence, your preview rights under
+   it end; the rights holder may enforce the licence and seek
+   removal of infringing copies through platform and legal channels.
 
 3. Reserved pricing shape
 
-   The planned shape for a future paid release is reserved:
+   The planned shape is reserved: CrewHull 2.0 is planned free,
+   released only when earned by blind proof, and once released free
+   it stays free to use under its licence — charging begins with a
+   later version. The first paid release is planned as CrewHull 3.0:
    a one-time fee, no subscription — founder $49 / standard $149 —
-   with updates free for 2 years. These figures describe an intended
-   future offer. They are not a current offer, not a price guarantee,
-   and not terms you can accept by using this preview.
+   with updates free for 2 years from purchase. Founder price
+   applies to the first paid CrewHull release; later major versions
+   may be priced separately unless final terms say otherwise. A free
+   2.0 release does not start any founder claim window. These
+   figures describe an intended future offer. They are not a current
+   offer, not a price guarantee, and not terms you can accept by
+   using this preview.
 
 4. Copyright and trademark retained
 
@@ -46,19 +92,22 @@ open-source license. No rights are granted except as stated below.
    holder. This license grants no trademark rights. You may refer to
    CrewHull by name to describe this preview truthfully; you may not
    use the name or marks to imply endorsement, or to brand a product
-   or service of your own.
+   or service of your own. No patent rights are granted by this
+   preview licence.
 
 5. No warranty, preview status
 
    This preview is provided "as is", without warranty of any kind.
    It is a shadow preview, not a live product: known defects exist,
    parts are stubs or placeholders, and signing, hardware testing,
-   and blind proof are still owed. Use it for reading and evaluation
-   only, at your own risk.
+   and blind proof are still owed. Use it for personal, evaluation,
+   and noncommercial use as granted in section 1 only, at your own
+   risk.
 
 6. Not legal advice; counsel gate
 
    This draft is not legal advice and does not create a lawyer-client
    relationship. If you need advice about your rights, consult your
-   own counsel. The rights holder's counsel gate must clear final
-   license text before any live or commercial release.
+   own counsel. External counsel must clear final license text
+   before any live or commercial release; internal review does not
+   replace that gate for a paid flip.
