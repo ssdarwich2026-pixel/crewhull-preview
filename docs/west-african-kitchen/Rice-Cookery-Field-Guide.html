@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A practical rice-cookery field guide for planning, testing and troubleshooting West African jollof methods without guessing at universal ratios.">
+<meta name="theme-color" content="#344b3b">
+<title>Rice Cookery Field Guide | The West African Kitchen</title>
+<style>
+:root{--cream:#f5efe4;--red:#792e35;--green:#344b3b;--gold:#c49a55;--ink:#302b27;--paper:#fffdf9;--line:#e6d9c7;--muted:#74695e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.72 Georgia,serif}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-head{background:var(--green);color:#fff;text-align:center;padding:34px 18px}
+.brand{max-width:1120px;margin:auto}
+.brand h1{font-size:clamp(1.5rem,3vw,2.05rem);line-height:1.15;margin:0 0 8px}
+.brand h1 a{color:#fff}
+.brand p{margin:0;color:#f2e7d7}
+.nav-wrap{background:var(--red);position:sticky;top:0;z-index:10}
+.nav{max-width:1180px;margin:auto;display:flex;justify-content:center;gap:3px;flex-wrap:wrap;padding:0 10px}
+.nav>a,.nav .drop>button{display:block;border:0;background:none;color:#fff;padding:13px 10px;font:600 .86rem Arial,sans-serif;cursor:pointer}
+.nav a:hover,.nav .drop>button:hover{background:#ffffff1c;text-decoration:none}
+.drop{position:relative}
+.drop-menu{display:none;position:absolute;top:100%;left:0;min-width:225px;background:var(--paper);border:1px solid var(--line);box-shadow:0 12px 28px #302b2726;padding:8px}
+.drop:hover .drop-menu,.drop:focus-within .drop-menu{display:block}
+.drop-menu a{display:block;padding:9px 11px;color:var(--green)}
+.wrap{max-width:1080px;margin:28px auto;padding:0 22px}
+.crumb,.meta,.kicker,.source-note{font: .88rem/1.55 Arial,sans-serif;color:var(--muted)}
+.crumb{font-weight:600;margin:0 0 14px}
+.hero,.panel,.lesson,.record{background:var(--paper);border:1px solid var(--line);border-radius:13px}
+.hero{padding:clamp(26px,5vw,54px);text-align:center;background:linear-gradient(125deg,#fffdf9,#f3e8d7);margin-bottom:24px}
+.eyebrow,.kicker{font:700 .73rem Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.hero h2{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.15;color:var(--green);margin:10px auto;max-width:780px}
+.hero p{max-width:780px;margin:0 auto 18px;color:#51473e;font-size:1.08rem}
+.btn{display:inline-block;background:var(--red);color:white;padding:11px 18px;border-radius:5px;font:700 .9rem Arial,sans-serif}
+.btn.secondary{background:transparent;color:var(--red);border:1px solid var(--red);margin-left:8px}
+.panel{padding:clamp(20px,4vw,32px);margin:22px 0}
+.panel h2,.lesson h3,.record h2{color:var(--green);line-height:1.25}
+.panel h2{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lesson{padding:19px}
+.lesson h3{margin:6px 0 8px}
+.lesson p{margin:7px 0}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{background:#f8f2e9;border-left:4px solid var(--gold);padding:16px 18px;border-radius:0 8px 8px 0}
+.step h3{margin:0 0 7px;color:var(--green);font-size:1.08rem}
+.step p{margin:0}
+table{width:100%;border-collapse:collapse;background:#fffdf9}
+th,td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f3e8d7;color:var(--green);font:700 .86rem Arial,sans-serif}
+td{font-size:.95rem}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:9px}
+.notice{padding:14px 16px;background:#fff2d8;border:1px solid #e7d2a9;border-radius:8px;color:#614c27}
+.record{padding:clamp(20px,4vw,30px);margin:22px 0}
+.record h2{margin-top:0}
+.record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.field label{display:block;font:600 .87rem Arial,sans-serif;color:var(--green);margin-bottom:5px}
+.field input,.field textarea,.field select{width:100%;padding:10px 11px;border:1px solid #cdbda8;border-radius:6px;background:white;color:var(--ink);font:1rem Arial,sans-serif}
+.field textarea{min-height:82px;resize:vertical}
+.field.full{grid-column:1/-1}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.actions button{border:0;border-radius:5px;background:var(--red);color:white;padding:11px 16px;font:700 .9rem Arial,sans-serif;cursor:pointer}
+.actions button.secondary{background:transparent;color:var(--red);border:1px solid var(--red)}
+.source-note{border-top:1px solid var(--line);padding-top:13px;margin-top:20px}
+.foot{background:var(--green);color:#f8f1e8;text-align:center;padding:30px 18px;margin-top:44px}
+.foot a{color:white}
+.footnav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:12px 0}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr}.nav{justify-content:flex-start}}
+@media(max-width:560px){.wrap{padding:0 14px;margin:18px auto}.grid,.record-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.btn.secondary{margin:9px 0 0}.hero{padding:27px 18px}}
+@media print{body{background:white;font-size:11pt}.site-head,.nav-wrap,.crumb,.hero .btn,.foot,.screen-only,.actions{display:none!important}.wrap{max-width:none;margin:0;padding:0}.hero,.panel,.lesson,.record{box-shadow:none;break-inside:avoid}.record{border:1px solid #777}.field input,.field textarea,.field select{border:0;border-bottom:1px solid #777;border-radius:0;padding:7px 0}.field textarea{min-height:55px}.source-note a{color:black;text-decoration:underline}body.print-record-only main>*:not(#test-record){display:none!important}body.print-record-only #test-record{display:block!important;margin:0;border:0;padding:0}}
+
+/* Four Doors + Bottom Bar champion port 2026-12-20 (local only) */
+.post-body .site-head,.post-body .nav-wrap,.post-body footer{display:none!important}
+body{padding-bottom:64px} /* room for mobile bottom bar */
+.akt-top{position:sticky;top:0;z-index:999;background:#792e35;display:flex;justify-content:center;gap:2px;flex-wrap:wrap}
+.akt-top a{color:#fff;text-decoration:none;font:600 15px Arial,sans-serif;padding:14px 13px;min-height:48px;box-sizing:border-box}
+.akt-top a:focus-visible,.akt-bottom a:focus-visible,.akt-door:focus-visible,.akt-card:focus-visible{outline:3px solid #c49a55;outline-offset:-3px}
+.akt-bottom{display:none}
+@media(max-width:760px){
+ .akt-bottom{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:999;background:#344b3b;
+   padding-bottom:env(safe-area-inset-bottom)}
+ .akt-bottom a{flex:1;color:#fff;text-decoration:none;text-align:center;
+   font:600 14px Arial,sans-serif;padding:15px 2px;min-height:52px;box-sizing:border-box}
+ .akt-top a{padding:12px 9px;font-size:14px}
+}
+.akt-doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px auto;max-width:1120px;padding:0 12px}
+.akt-door{background:#344b3b;color:#fff;text-decoration:none;border-radius:12px;padding:18px 14px;
+  font:700 18px Arial,sans-serif;min-height:56px}
+.akt-door span{display:block;font:400 13px Arial,sans-serif;color:#f2e7d7;margin-top:4px}
+.akt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;max-width:1120px;margin:auto;padding:0 12px}
+.akt-card{background:#fffdf9;border:1px solid #e6d9c7;border-radius:12px;overflow:hidden;
+  text-decoration:none;color:#302b27;display:block}
+.akt-card img{width:100%;height:130px;object-fit:cover;display:block}
+.akt-card-t{display:block;font:700 16px Georgia,serif;padding:10px 12px 4px}
+.akt-badge{display:block;font:600 12px Arial,sans-serif;color:#792e35;padding:0 12px 12px}
+.akt-note{max-width:1120px;margin:8px auto;padding:0 12px}
+.akt-crumb{font:600 14px Arial,sans-serif;padding:12px;max-width:1120px;margin:auto}
+.akt-crumb a{color:#792e35;padding:8px 4px}
+.akt-foot{background:#344b3b;color:#f2e7d7;padding:24px 14px 84px;font:15px/1.9 Arial,sans-serif}
+.akt-foot a{color:#fff}
+.akt-foot nav{display:flex;flex-wrap:wrap;gap:4px 18px;max-width:1120px;margin:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* WAK clean polish 2026-12-20 Pod C — design tokens on existing palette (cream/red/green/gold), website-not-blog tile system */
+:root{--space-1:8px;--space-2:14px;--space-3:22px;--space-4:34px;--radius:14px;--radius-sm:9px;--shadow:0 2px 10px #302b270d;--shadow-lift:0 12px 26px #302b2718;--focus:#8a6a2f}
+::selection{background:#e9d9b8}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+h1,h2,h3{text-wrap:balance;overflow-wrap:anywhere}
+p,li{text-wrap:pretty}
+img{max-width:100%;height:auto;border-radius:var(--radius-sm)}
+.grid{align-items:stretch}
+.tile,.recipe-card{height:100%;box-shadow:var(--shadow)}
+.recipe-card{display:flex;flex-direction:column}
+.recipe-card>a:last-child,.recipe-card .more{margin-top:auto;padding-top:var(--space-2)}
+.tile:hover,.recipe-card:hover{box-shadow:var(--shadow-lift)}
+.panel,.hero{box-shadow:var(--shadow)}
+.notice{border-left:4px solid var(--gold);line-height:1.6}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.nav>a,.nav .drop>button{min-height:44px}
+table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
+@media(max-width:540px){.tile{min-height:0}.panel{margin:16px 0}.section-head{margin:26px 0 12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.nav-wrap,.akt-top,.akt-bottom{display:none!important}body{padding-bottom:0;background:#fff}}
+</style>
+</head>
+<body>
+<header class="site-head"><div class="brand"><h1><a href="index.html">The West African Kitchen</a></h1><p>Authentic West African Food. Shared Across Generations.</p></div></header>
+<nav class="akt-top" aria-label="Main">
+  <a href="index.html">Home</a>
+  <a href="Recipes-Page.html">Recipes</a>
+  <a href="index.html#collections">Collections</a>
+  <a href="index.html#wak-guides">Guides</a>
+  <a href="About-Page.html">Our Story</a>
+</nav>
+<main class="wrap">
+<p class="crumb"><a href="index.html">Home</a> / <a href="Rice-and-Jollof.html">Rice &amp; Jollof</a> / Rice Cookery Field Guide</p>
+<section class="hero">
+<span class="eyebrow">Cooking Academy · Rice &amp; Jollof</span>
+<h2>Rice Cookery Field Guide</h2>
+<p>A practical notebook for making rice results repeatable: control the variables, observe the grain, and change one thing at a time. This is a technique guide, not a universal jollof recipe.</p>
+<a class="btn" href="#test-record">Open the kitchen test sheet</a>
+<a class="btn secondary" href="Rice-and-Jollof.html">Back to Rice &amp; Jollof</a>
+</section>
+
+<section class="panel">
+<h2>Start with the variables</h2>
+<p>Rice behaves differently across varieties, brands, age, processing, batch size and cooking equipment. A ratio or timing that works in one pot may fail in another. Before changing a method, record the setup so the result can be repeated.</p>
+<div class="grid">
+<article class="lesson"><span class="kicker">01 · Grain</span><h3>Identify the rice</h3><p>Record the variety and package details. Keep the same rice for a comparison test; changing brands at the same time as changing liquid makes the result hard to interpret.</p></article>
+<article class="lesson"><span class="kicker">02 · Preparation</span><h3>Rinse, soak, drain</h3><p>Follow the chosen recipe's preparation method. If it calls for rinsing or soaking, record how long and how thoroughly the rice was drained.</p></article>
+<article class="lesson"><span class="kicker">03 · Measurement</span><h3>Measure consistently</h3><p>Use the same measuring vessel or a scale throughout a test series. Record whether rice was measured dry, rinsed, soaked or drained.</p></article>
+<article class="lesson"><span class="kicker">04 · Vessel</span><h3>Record the pot</h3><p>Note the pot material, diameter, lid fit, cooker model and batch depth. These affect heat transfer and how steam moves through the rice.</p></article>
+<article class="lesson"><span class="kicker">05 · Liquid</span><h3>Describe the broth</h3><p>Record the total thin liquid available to the rice. Thick sauce, fat and solids are not interchangeable with free broth or water.</p></article>
+<article class="lesson"><span class="kicker">06 · Finish</span><h3>Rest before judging</h3><p>Record the rest and release method. Evaluate the rice after the same rest period each time, then fluff gently and inspect the grains.</p></article>
+</div>
+</section>
+
+<section class="panel">
+<h2>A repeatable jollof workflow</h2>
+<div class="steps">
+<article class="step"><h3>1. Prepare everything first</h3><p>Measure the rice, aromatics, seasonings and planned liquid. Prepare the meat or vegetables separately according to the recipe being tested.</p></article>
+<article class="step"><h3>2. Build the cooking base</h3><p>Cook the aromatics and brown the main ingredients as directed. Keep notes on color and texture rather than relying only on elapsed time.</p></article>
+<article class="step"><h3>3. Make the broth usable</h3><p>Check that the cooking liquid is thin and evenly distributed. In a pressure cooker, deglaze the base and follow the appliance's own minimum-liquid and fill guidance.</p></article>
+<article class="step"><h3>4. Add rice with care</h3><p>Distribute the drained rice evenly. Avoid vigorous stirring that can break grains or turn a clear layer into a starchy mixture.</p></article>
+<article class="step"><h3>5. Follow the recipe's stated method</h3><p>Use the timing and heat settings for the specific recipe and vessel. Do not borrow stovetop timing or liquid ratios for an electric pressure cooker.</p></article>
+<article class="step"><h3>6. Rest, inspect and record</h3><p>Use the recipe's stated release and rest. Check the top, center and bottom of the batch, then record texture, tenderness and any sticking.</p></article>
+</div>
+<p class="notice">Important: this sequence is a planning framework. It does not supply a tested ingredient list, liquid ratio, pressure setting or cooking time for Jollof Rice or goat jollof.</p>
+</section>
+
+<section class="panel">
+<h2>Troubleshooting without guesswork</h2>
+<p>Use these as possible causes to investigate, not guaranteed diagnoses. In the next test, change one variable at a time and write down what changed.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>What you observe</th><th>Possible variables to inspect</th><th>What to record next</th></tr></thead>
+<tbody>
+<tr><td>Soft, broken or mushy grains</td><td>Excess free liquid, longer cooking, incomplete draining, vigorous stirring or a rice variety that behaves differently.</td><td>Dry-rice measure, liquid measure, drain method, heat/time and how much the rice was stirred.</td></tr>
+<tr><td>Hard or chalky centers</td><td>Insufficient available liquid, undercooking, uneven liquid distribution, a tight batch or an inaccurate rest/release.</td><td>Rice preparation, liquid remaining, batch depth, cooking stage and rest time.</td></tr>
+<tr><td>Scorched or stuck bottom</td><td>Thick residue on the base, insufficient thin liquid, high direct heat or incomplete deglazing.</td><td>What was on the pot base before cooking, liquid consistency, heat setting and any cooker warning.</td></tr>
+<tr><td>Uneven texture from top to bottom</td><td>Uneven rice depth, uneven liquid distribution, crowded vessel or inconsistent heat/steam.</td><td>Pot dimensions, batch size, rice depth, placement of liquid and whether the batch rested undisturbed.</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="panel">
+<h2>Pressure-cooker adaptations need their own tests</h2>
+<ul>
+<li>Do not transfer stovetop liquid ratios or timing directly to a pressure cooker.</li>
+<li>Follow the exact appliance manual for minimum liquid, maximum fill, lid sealing and pressure release.</li>
+<li>Keep the pot base free of stuck-on browned residue before pressure cooking; thick mixtures may behave differently from thin broth.</li>
+<li>Test the meat stage and rice stage as separate outcomes. Tender meat does not prove that the rice stage is correct.</li>
+<li>Record any burn warning, failed seal, unexpected release or unsafe handling. Stop and correct the method before another test.</li>
+</ul>
+<p><a href="recipes/jollof-rice.html">Open the separate Instant Pot West African Goat Jollof development draft →</a></p>
+</section>
+
+<section class="panel">
+<h2>After cooking: cool and store leftovers safely</h2>
+<p>For cooked rice, meat and other perishable leftovers, follow general food-safety guidance rather than leaving a pot on the counter to cool for hours:</p>
+<ul>
+<li>Refrigerate or freeze leftovers within 2 hours; reduce that to 1 hour when the surrounding temperature is above 90°F (32°C).</li>
+<li>Divide a large batch into shallow containers so it cools more quickly.</li>
+<li>Use refrigerated leftovers within 4 days, or freeze them sooner if they will not be eaten in that period.</li>
+<li>Reheat leftovers to 165°F (74°C), checking with a food thermometer.</li>
+</ul>
+<p>Source: <a href="https://www.foodsafety.gov/people-at-risk" target="_blank" rel="noopener">FoodSafety.gov — Store Your Leftovers Safely</a>. Always check current official guidance for the food and situation.</p>
+</section>
+
+<section class="record" id="test-record">
+<h2>Printable rice test record</h2>
+<p class="meta">Use one sheet for one complete test. This local preview form does not save entries to a website or database; print it or copy your notes into the project test log.</p>
+<div class="record-grid">
+<div class="field"><label for="testDate">Test date</label><input id="testDate" type="text" placeholder="YYYY-MM-DD"></div>
+<div class="field"><label for="recipeName">Recipe and version</label><input id="recipeName" type="text" placeholder="Dish / draft version"></div>
+<div class="field"><label for="riceType">Rice variety / brand</label><input id="riceType" type="text"></div>
+<div class="field"><label for="riceAmount">Dry rice amount and measure</label><input id="riceAmount" type="text"></div>
+<div class="field"><label for="prep">Rinse, soak and drain details</label><input id="prep" type="text"></div>
+<div class="field"><label for="vessel">Pot / cooker / batch size</label><input id="vessel" type="text"></div>
+<div class="field"><label for="liquid">Thin liquid amount and type</label><input id="liquid" type="text"></div>
+<div class="field"><label for="heatTime">Heat, pressure and timing</label><input id="heatTime" type="text"></div>
+<div class="field"><label for="release">Release and rest</label><input id="release" type="text"></div>
+<div class="field"><label for="result">Result</label><select id="result"><option value="">Choose one</option><option>Grains separate and tender</option><option>Too soft / mushy</option><option>Hard center</option><option>Uneven texture</option><option>Scorched / stuck</option><option>Other / incomplete</option></select></div>
+<div class="field full"><label for="observations">Observations — meat tenderness, grain texture, top/center/bottom, sticking or warnings</label><textarea id="observations"></textarea></div>
+<div class="field full"><label for="nextTest">One change to test next time</label><textarea id="nextTest"></textarea></div>
+<div class="field full"><label for="evidence">Photo filenames and evidence notes</label><textarea id="evidence"></textarea></div>
+</div>
+<div class="actions screen-only"><button type="button" id="printRecord">Print test record</button><button type="button" class="secondary" id="clearRecord">Clear fields</button></div>
+<p id="recordStatus" class="meta screen-only" role="status" aria-live="polite"></p>
+</section>
+
+<section class="panel">
+<h2>What this guide does — and does not — certify</h2>
+<p>This field guide provides a repeatable observation framework. It does not certify a dish, replace a complete recipe or claim that any method has been kitchen-tested. Jollof Rice and Instant Pot West African Goat Jollof remain <b>IN DEVELOPMENT</b> until real cooking, documented results and editorial review are complete.</p>
+<p><a href="Recipes-Page.html">Browse recipe statuses →</a> · <a href="Cooking-Academy.html">Return to Cooking Academy →</a></p>
+</section>
+<section class="hero-strip" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0"><a href="recipes/jollof-rice.html"><img src="images/jollof-rice-1.webp" alt="jollof-rice illustration" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:12px"></a><a href="recipes/egusi-soup.html"><img src="images/egusi-soup-1.webp" alt="egusi-soup illustration" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:12px"></a><a href="recipes/groundnut-stew-maafe.html"><img src="images/groundnut-stew-maafe-1.webp" alt="groundnut-stew-maafe illustration" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:12px"></a><a href="recipes/waakye.html"><img src="images/waakye-1.webp" alt="waakye illustration" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:12px"></a><a href="recipes/yassa-poulet.html"><img src="images/yassa-poulet-1.webp" alt="yassa-poulet illustration" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:12px"></a><a href="recipes/thieboudienne.html"><img src="images/thieboudienne-1.webp" alt="thieboudienne illustration" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:12px"></a></section><p style="font:600 .8rem Arial,sans-serif;color:#74695e">3D Press illustrations, not photographs of the cooked dishes. Recipes are development drafts, not kitchen-tested yet.</p></main>
+<footer class="akt-foot">
+  <p style="max-width:1120px;margin:0 auto 10px"><strong>The West African Kitchen</strong></p>
+  <nav aria-label="All pages">
+    <a href="index.html">Home</a>
+    <a href="Recipes-Page.html">All 10 recipes</a>
+    <a href="Rice-and-Jollof.html">Rice &amp; Jollof</a>
+    <a href="Soups-and-Stews.html">Soups &amp; Stews</a>
+    <a href="Grills-and-Street-Food.html">Grills &amp; Street Food</a>
+    <a href="Fufu-and-Sides.html">Fufu &amp; Sides</a>
+    <a href="Soups-and-Sides.html">Soups &amp; Sides</a>
+    <a href="West-African-Food-Heritage.html">Food Heritage</a>
+    <a href="Cooking-Academy.html">Cooking Academy</a>
+    <a href="Meal-Planning.html">Meal Planning</a>
+    <a href="Modern-Cooking.html">Modern Kitchen</a>
+    <a href="Rice-Cookery-Field-Guide.html">Rice Cookery Guide</a>
+    <a href="Seasonal-Celebrations.html">Seasonal &amp; Celebrations</a>
+    <a href="About-Page.html">About / Our Story</a>
+  </nav>
+  <p style="max-width:1120px;margin:14px auto 0">Contact details coming soon. Recipes are labelled honestly by testing status; development drafts are not kitchen-tested. &#169; The West African Kitchen</p>
+</footer>
+<script>
+document.getElementById("printRecord").addEventListener("click",()=>{
+ document.body.classList.add("print-record-only");
+ window.print();
+});
+window.addEventListener("afterprint",()=>document.body.classList.remove("print-record-only"));
+document.getElementById("clearRecord").addEventListener("click",()=>{
+ document.querySelectorAll("#test-record input,#test-record textarea,#test-record select").forEach(field=>field.value="");
+ document.getElementById("recordStatus").textContent="Fields cleared.";
+});
+</script>
+<nav class="akt-bottom" aria-label="Quick">
+  <a href="index.html">Home</a>
+  <a href="Recipes-Page.html">Recipes</a>
+  <a href="index.html#collections">Collections</a>
+  <a href="About-Page.html">About</a>
+</nav>
+<script>
+(function(){
+  var held=['Desserts.html','Kitchen-Marketplace.html','Contact-Page.html','Privacy-Page.html'];
+  var links=document.querySelectorAll('a[href]');
+  for(var i=0;i<links.length;i++){
+    var h=links[i].getAttribute('href')||'';
+    for(var j=0;j<held.length;j++){
+      if(h.indexOf(held[j])>-1 && !links[i].closest('.akt-top,.akt-bottom,.akt-foot')){
+        var card=links[i].closest?links[i].closest('.card,li'):null;
+        (card||links[i]).style.display='none';
+      }
+    }
+  }
+  var path=window.location.pathname;
+  if(path.indexOf('index.html')===-1 && path!=='/'){
+    var isRecipe=path.indexOf('/recipes/')>-1;
+    var prefix=isRecipe?'../':'';
+    var crumb=document.createElement('nav');
+    crumb.className='akt-crumb';crumb.setAttribute('aria-label','Breadcrumb');
+    function link(href,text){var a=document.createElement('a');a.setAttribute('href',href);a.textContent=text;return a;}
+    crumb.appendChild(link(prefix+'index.html','Home'));
+    crumb.appendChild(document.createTextNode(' / '));
+    if(isRecipe){crumb.appendChild(link('../Recipes-Page.html','Recipes'));crumb.appendChild(document.createTextNode(' / '));}
+    var cur=document.createElement('span');cur.setAttribute('aria-current','page');
+    cur.textContent=(document.title||'This page').split('|')[0].trim();
+    crumb.appendChild(cur);crumb.appendChild(document.createTextNode(' '));
+    var back=link('#','\u2190 Back');
+    back.addEventListener('click',function(ev){ev.preventDefault();history.back();});
+    crumb.appendChild(back);
+    var main=document.querySelector('main,.wrap');
+    if(main){main.insertBefore(crumb,main.firstChild);}
+  }
+})();
+</script>
+</body>
+</html>
