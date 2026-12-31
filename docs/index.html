@@ -205,6 +205,10 @@ body{padding-bottom:76px}
 .modal h2{font-size:26px;margin:10px 0;letter-spacing:-.02em}.modal p{color:#424245;line-height:1.6}
 .modal-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
 @media(max-width:600px){.sticky-cta .btn{flex:1;text-align:center;padding:11px 8px;font-size:13px}body{padding-bottom:92px}}
+/* Mobile hero fix 2026-12-30: decorative circle must never cover headline/intro */
+.hero{isolation:isolate}.hero:after{z-index:0}.hero-grid{position:relative;z-index:1}
+.modal-actions [hidden]{display:none!important}
+@media(max-width:850px){.hero:after{display:none}.hero{background:linear-gradient(180deg,#fff 0%,#f5f5f7 100%)}}
 </style>
 <noscript><style>.panel{display:block!important}.tabrail{display:none}</style></noscript><style>.pill{background:#fff;border:1px solid #d2d2d7;color:#424245}.pill.free{border-color:#b7e3c0;color:#1a7f37;background:#f2fbf4}.brand-mark{background:#fff}.footer-logo{border-radius:12px}</style><style>.mission strong,.price-card p,.step span,.worker small,.header-note{color:#424245!important}.price-card h2,.price-card h3,.step strong,.worker strong{color:#1d1d1f!important}:focus-visible{outline:3px solid #0071e3!important;outline-offset:2px}.label.free{background:#e6f4ea;color:#1a7f37}th{background:#f5f5f7}</style></head>
 <body>
