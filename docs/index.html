@@ -1,64 +1,432 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CrewHull — Your AI. Your Crew. Your Work.</title><meta name="description" content="CrewHull is being developed to organize specialized AI workers into coordinated teams. Start with free UNBOX; CrewHull 2.0 is planned at $49 one time and is not yet available for purchase."><link rel="canonical" href="https://crewhull.com/"><meta property="og:type" content="website"><meta property="og:site_name" content="CrewHull"><meta property="og:title" content="CrewHull — Your AI. Your Crew. Your Work."><meta property="og:description" content="CrewHull is being developed to organize specialized AI workers into coordinated teams. Start with free UNBOX; CrewHull 2.0 is planned at $49 one time and is not yet available for purchase."><meta property="og:url" content="https://crewhull.com/"><meta property="og:image" content="https://crewhull.com/photo1-laptop-bright.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://crewhull.com/photo1-laptop-bright.webp"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:clip;background:#fbfbfd;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-nav{position:fixed;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:center;padding:10px 5vw;background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08);z-index:5}
-.logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#1d1d1f}.logo b{color:#0a7d2c}nav a{color:#424245;text-decoration:none;margin-left:18px;font-weight:500;font-size:14px;padding:14px 4px;display:inline-block}nav a:hover{color:#0066cc}
-.hero{padding:150px 5vw 40px;text-align:center;background:#fbfbfd}
-.kicker{color:#b64400;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:14px;text-align:center}
-h1{font-size:clamp(52px,9vw,110px);line-height:.98;margin:16px auto;letter-spacing:-.03em;font-weight:700}.green{color:#0a7d2c}
-.lede{font-size:clamp(19px,2.4vw,26px);line-height:1.45;color:#424245;max-width:820px;margin:0 auto}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;justify-content:center}.btn{background:#0071e3;color:#fff;font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}.btn:hover{background:#0077ed}.btn.ghost{background:transparent;color:#0066cc;border:1px solid #0066cc}
-.hero img{max-width:1120px;margin:44px auto 0;display:block}
-main section{padding:96px 5vw;scroll-margin-top:70px;background:#fbfbfd}main section:nth-of-type(even){background:#f5f5f7}
-section>*{max-width:1020px;margin-left:auto;margin-right:auto}
-h2{font-size:clamp(38px,6vw,72px);line-height:1.04;margin:14px auto 22px;letter-spacing:-.025em;font-weight:700;text-align:center}
-.muted{color:#6e6e73;font-size:clamp(17px,2.2vw,22px);line-height:1.55;max-width:860px}
-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:28px;box-shadow:0 18px 50px rgba(0,0,0,.14);margin:30px auto;display:block}
-.spec{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;justify-content:center}.spec span{border:1px solid rgba(0,0,0,.14);border-radius:999px;padding:9px 15px;color:#424245;background:#fff;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px}.card{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:24px;padding:30px;box-shadow:0 4px 24px rgba(0,0,0,.05)}main section:nth-of-type(even) .card{background:#fbfbfd}.card h3{margin:0 0 10px;font-size:24px;letter-spacing:-.01em}.card p{color:#6e6e73;line-height:1.55;font-size:17px}
-footer{padding:52px 5vw;color:#6e6e73;border-top:1px solid rgba(0,0,0,.1);background:#f5f5f7;font-size:14px;line-height:1.6;text-align:center}
-.centerline{font-size:clamp(20px,3vw,32px);font-weight:700;line-height:1.28;max-width:900px;margin:20px auto;color:#1d1d1f;text-align:center;letter-spacing:-.015em}
-.centerline .rent{color:#c81e1e}.centerline .own{color:#0a7d2c}
-.clock{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:18px;margin:28px auto}
-.price{font-size:clamp(40px,6vw,68px);font-weight:700;line-height:1;letter-spacing:-.03em}.price small{font-size:18px;color:#6e6e73}
-.bad{border-top:4px solid #e8b4b4}.good{border-top:4px solid #0a7d2c}
-.meter{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:24px;padding:30px;margin:24px auto}
-.bar{height:16px;background:#e8e8ed;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:#0a7d2c}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:18px}.stepnum{font-size:46px;font-weight:700;color:#0a7d2c}
-.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px;margin:28px auto}
-.scalebar{margin:14px 0}.scalebar span{display:flex;justify-content:space-between;color:#6e6e73;font-weight:600;margin-bottom:6px}
-.track{height:14px;background:#e8e8ed;border-radius:999px;overflow:hidden}.track i{display:block;height:100%;background:#86868b}.track i.greenbar{background:#0a7d2c}
-table{width:100%;border-collapse:collapse;margin:24px auto;font-size:17px;background:#fff;border-radius:18px;overflow:hidden}th,td{border:1px solid rgba(0,0,0,.08);padding:15px;text-align:left;vertical-align:top}th{background:#f5f5f7}td{color:#424245}td:first-child{font-weight:700;color:#1d1d1f}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}.gallery .card{text-align:left}
-details.mobilenav{display:none}details.mobilenav summary{cursor:pointer;font-weight:600;color:#1d1d1f;list-style:none;padding:12px;min-height:48px}details.mobilenav div{position:absolute;right:5vw;top:56px;background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:18px;padding:14px;display:grid;gap:6px;box-shadow:0 18px 50px rgba(0,0,0,.14)}details.mobilenav a{margin:0;padding:12px 10px;min-height:48px}
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px;align-items:stretch}.arrow{font-size:32px;color:#0a7d2c;font-weight:700;align-self:center;text-align:center}
-.source{color:#6e6e73;font-size:15px;line-height:1.6;max-width:920px}.source a{color:#0066cc}
-.skip{position:absolute;left:-9999px;top:0;background:#0071e3;color:#fff;padding:12px 18px;font-weight:700;z-index:20;border-radius:999px}.skip:focus{left:12px;top:12px}
-.tour{display:flex;gap:10px;flex-wrap:wrap;margin:22px auto;justify-content:center}.tour a{border:1px solid rgba(0,0,0,.14);border-radius:999px;padding:12px 17px;color:#0066cc;text-decoration:none;background:#fff;font-weight:600}
-.stickycta{display:none}
-.bignum{font-size:clamp(72px,14vw,170px);font-weight:700;line-height:.95;letter-spacing:-.045em;text-align:center}.bignum span{color:#0a7d2c}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101820">
+<title>CrewHull — Are You Ready to Navigate Your Crew?</title>
+<meta name="description" content="Own a crew that gets the work done. UNBOX free today; CrewHull 2.0 in development, $49 planned, January 3 target earned not promised.">
+<link rel="canonical" href="https://crewhull.com/">
+<meta property="og:title" content="CrewHull — Are You Ready to Navigate Your Crew?">
+<meta property="og:description" content="Own a crew that gets the work done. UNBOX free today. CrewHull 2.0 in development.">
+<meta property="og:image" content="https://crewhull.com/photo1-laptop-bright.webp">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<style>
+:root{
+  --ink:#14221d;--muted:#617069;--paper:#f6f7f2;--white:#fff;
+  --green:#a9e36b;--green-dark:#1e6a43;--line:#dfe5dc;
+  --night:#101d19;--night-2:#1a2b24;--gold:#f1c879;
+  --shadow:0 18px 55px rgba(17,38,27,.10);--radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:var(--green);padding:12px 16px;border-radius:10px;z-index:100}
+.skip:focus{left:12px}
+.site-header{position:sticky;top:0;z-index:30;background:rgba(16,29,25,.96);backdrop-filter:blur(18px);color:white;border-bottom:1px solid rgba(255,255,255,.10)}
+.topline{max-width:1180px;margin:auto;padding:15px 26px 12px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;font-size:21px;letter-spacing:-.7px;white-space:nowrap}
+.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--green);display:grid;place-items:center;color:var(--night);font-weight:950;font-size:18px}
+.brand span em{font-style:normal;color:var(--green)}
+.header-note{font-size:12px;color:#b8c8bd;letter-spacing:.12em;text-transform:uppercase}
+.tabrail{max-width:1180px;margin:auto;padding:0 18px 12px;display:flex;gap:7px;overflow-x:auto;scrollbar-width:thin}
+.tab{border:1px solid transparent;background:transparent;color:#c7d1ca;padding:10px 14px;border-radius:999px;white-space:nowrap;cursor:pointer;font-size:13px;font-weight:650;transition:.18s}
+.tab:hover{background:rgba(255,255,255,.08);color:#fff}
+.tab[aria-selected="true"]{background:var(--green);color:var(--night)}
+main{min-height:75vh}
+.panel{display:none;animation:appear .24s ease}
+.panel.active{display:block}
+@keyframes appear{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+.wrap{max-width:1120px;margin:auto;padding:0 28px}
+.hero{background:var(--night);color:white;padding:76px 0 66px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:600px;height:600px;border-radius:50%;right:-170px;top:-280px;background:radial-gradient(circle,rgba(169,227,107,.18),transparent 68%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center;position:relative;z-index:1}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--green);font-weight:800;margin:0 0 18px}
+h1{font-size:clamp(42px,6.2vw,76px);line-height:.99;letter-spacing:-.065em;margin:0 0 24px;max-width:760px}
+h1 .accent{color:var(--green)}
+.hero-copy{font-size:clamp(17px,2vw,20px);line-height:1.65;color:#c6d2ca;max-width:660px;margin:0}
+.hero-support{color:#dfe8e1;font-size:15px;line-height:1.6;margin:18px 0 0;max-width:590px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px;border:1px solid transparent;cursor:pointer;transition:transform .18s,background .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--green);color:var(--night)}
+.btn-primary:hover{background:#c0f18a}
+.btn-outline{border-color:rgba(255,255,255,.32);color:#fff;background:transparent}
+.btn-outline:hover{background:rgba(255,255,255,.08)}
+.btn-light{background:var(--night);color:white}
+.btn-light:hover{background:#254035}
+.statusline{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.pill{border:1px solid rgba(255,255,255,.18);color:#d9e4dc;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:650}
+.pill.free{border-color:rgba(169,227,107,.55);color:var(--green)}
+.visual{background:linear-gradient(145deg,#263c31,#14231d);border:1px solid rgba(255,255,255,.15);border-radius:30px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.25);min-height:350px;position:relative}
+.visual-top{display:flex;justify-content:space-between;align-items:center;color:#d7e3da;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.live-dot{width:8px;height:8px;background:var(--green);border-radius:50%;display:inline-block;margin-right:7px;box-shadow:0 0 0 5px rgba(169,227,107,.12)}
+.mission{margin:25px 0 16px;padding:17px;border-radius:17px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}
+.mission small{color:#b8c8bd;text-transform:uppercase;letter-spacing:.1em;font-size:10px;font-weight:800}
+.mission strong{display:block;color:white;font-size:19px;line-height:1.25;margin-top:7px}
+.worker-list{display:grid;gap:9px}
+.worker{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:10px 12px;border-radius:14px;color:#eef4ef;font-size:13px}
+.worker-icon{width:31px;height:31px;border-radius:10px;background:rgba(169,227,107,.15);color:var(--green);display:grid;place-items:center;font-weight:900}
+.worker small{display:block;color:#aebdb3;font-size:11px;margin-top:2px}
+.worker .state{margin-left:auto;color:var(--green);font-size:10px;text-transform:uppercase;letter-spacing:.08em;font-weight:800}
+.section{padding:70px 0}
+.section-head{max-width:760px;margin:0 auto 32px;text-align:center}
+.kicker{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--green-dark);font-weight:850;margin:0 0 12px}
+h2{font-size:clamp(31px,4.5vw,51px);letter-spacing:-.05em;line-height:1.06;margin:0 0 15px}
+.section-head p,.intro{font-size:17px;line-height:1.7;color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 6px 25px rgba(20,34,29,.035)}
+.card .num{font-size:12px;color:var(--green-dark);font-weight:900;letter-spacing:.12em}
+.card h3{font-size:20px;letter-spacing:-.025em;margin:12px 0 8px}
+.card p{color:var(--muted);font-size:15px;line-height:1.65;margin:0}
+.iconbox{width:42px;height:42px;border-radius:13px;background:#edf5e5;color:var(--green-dark);display:grid;place-items:center;font-size:19px;font-weight:900}
+.callout{background:#eaf3e3;border:1px solid #d6e7c9;border-radius:22px;padding:25px 28px;margin:28px 0}
+.callout strong{display:block;font-size:18px;margin-bottom:7px}
+.callout p{color:#4c6254;line-height:1.65;margin:0;font-size:15px}
+.dark-band{background:var(--night);color:white;padding:58px 0}
+.dark-band h2{max-width:700px}
+.dark-band p{color:#c2d0c6;line-height:1.7;max-width:750px}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:26px}
+.step{background:#1c3027;border:1px solid rgba(255,255,255,.1);border-radius:17px;padding:17px 14px;min-height:145px}
+.step b{display:block;color:var(--green);font-size:12px;letter-spacing:.1em}
+.step strong{display:block;margin:10px 0 6px;font-size:15px}
+.step span{font-size:12px;color:#b7c6bc;line-height:1.5;display:block}
+.panel-head{padding:56px 0 34px;background:linear-gradient(180deg,#eaf1e5 0%,var(--paper) 100%)}
+.panel-head .wrap{max-width:1000px}
+.panel-head h1{font-size:clamp(38px,5vw,60px);color:var(--ink);max-width:850px}
+.panel-head .hero-copy{color:#5b6a61;max-width:800px}
+.content{padding:38px 0 75px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.role-card{display:flex;gap:14px;align-items:flex-start}
+.role-card .iconbox{flex:0 0 42px}
+.role-card h3{margin:2px 0 5px;font-size:17px}
+.role-card p{font-size:14px}
+.label{display:inline-flex;border-radius:999px;padding:6px 10px;background:#edf1ec;color:#4f6156;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.label.planned{background:#fff2d9;color:#805b18}
+.label.free{background:#eaf5df;color:#316c3c}
+.price-card{background:var(--night);color:white;border-radius:26px;padding:30px}
+.price-card .price{font-size:56px;letter-spacing:-.06em;font-weight:850}
+.price-card p{color:#c5d2c9;line-height:1.6}
+.price-card .fine{font-size:13px;color:#9eafa4}
+table{width:100%;border-collapse:collapse;background:white;border-radius:18px;overflow:hidden;font-size:14px}
+th,td{padding:15px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+th{background:#eef2eb;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#526258}
+td{color:#516057}
+td:first-child{font-weight:750;color:var(--ink)}
+.faq-list{display:grid;gap:10px}
+details.faq-item{background:white;border:1px solid var(--line);border-radius:17px;padding:0 19px}
+details.faq-item summary{cursor:pointer;list-style:none;padding:18px 28px 18px 0;font-weight:800;position:relative}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary:after{content:"+";position:absolute;right:0;top:14px;font-size:24px;color:var(--green-dark)}
+details.faq-item[open] summary:after{content:"−"}
+details.faq-item p{color:var(--muted);font-size:15px;line-height:1.7;margin:0 0 18px;max-width:850px}
+.proof-meter{display:flex;align-items:center;gap:18px;background:white;border:1px solid var(--line);border-radius:22px;padding:22px}
+.proof-zero{font-size:50px;font-weight:900;letter-spacing:-.06em;color:var(--green-dark)}
+.proof-meter p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.site-footer{background:#e9eee7;padding:35px 0;color:#5e6b62;font-size:13px;line-height:1.7}
+.footer-inner{max-width:1120px;margin:auto;padding:0 28px;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+.footer-brand{font-size:17px;font-weight:900;color:var(--ink)}
+.footer-links{display:flex;flex-wrap:wrap;gap:15px}
+.footer-links a{color:#405448;text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.small{font-size:12px;color:#758278;line-height:1.6}
+.inline-link{color:var(--green-dark);font-weight:800}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+.tab-hint{font-size:12px;color:#9fb0a4;margin-left:auto;white-space:nowrap;padding:10px 8px}
+:focus-visible{outline:3px solid #9bdc64;outline-offset:3px}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:34px}.visual{max-width:600px}.steps{grid-template-columns:repeat(3,1fr)}.grid-3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+ .topline{padding:12px 16px}.header-note{display:none}.tabrail{padding:0 12px 10px;gap:5px}.tab{font-size:12px;padding:10px 12px}
+ .wrap{padding:0 19px}.hero{padding:52px 0 48px}.hero-grid{gap:28px}h1{font-size:43px}
+ .visual{padding:16px;min-height:0;border-radius:22px}.mission strong{font-size:17px}
+ .section{padding:52px 0}.grid-3,.grid-2,.two-col{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
+ .panel-head{padding:42px 0 25px}.panel-head h1{font-size:39px}.content{padding:25px 0 55px}
+ .card{padding:20px}.price-card .price{font-size:48px}
+ .proof-meter{align-items:flex-start}.proof-zero{font-size:42px}
+ .footer-inner{padding:0 19px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+.brand-mark{overflow:hidden;padding:0}.brand-mark img{width:100%;height:100%;object-fit:cover;display:block}.hero-photo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block;margin-bottom:16px}.scale-strip{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}@media(max-width:600px){.scale-strip{grid-template-columns:1fr}}
+.footer-logo{width:44px;height:44px;border-radius:12px;object-fit:cover;display:block;margin-bottom:10px}
+.steps-5{grid-template-columns:repeat(5,1fr)}@media(max-width:600px){.steps-5{grid-template-columns:1fr 1fr}}.tablewrap{overflow-x:auto}
+</style>
+<noscript><style>.panel{display:block!important}.tabrail{display:none}</style></noscript></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="topline">
+    <a class="brand" href="#" data-tab-link="home" aria-label="CrewHull home"><span class="brand-mark"><img src="/icon-192.png" alt="" width="34" height="34"></span><span>Crew<em>Hull</em></span></a>
+    <div class="header-note">Your AI. Your Crew. Your Work.</div>
+  </div>
+  <nav class="tabrail" role="tablist" aria-label="CrewHull sections">
+    <button class="tab" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" data-tab="home">Home</button>
+    <button class="tab" role="tab" id="tab-how" aria-controls="panel-how" aria-selected="false" data-tab="how">How It Works</button>
+    <button class="tab" role="tab" id="tab-build" aria-controls="panel-build" aria-selected="false" data-tab="build">What You Can Build</button>
+    <button class="tab" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" data-tab="tech">Technology</button>
+    <button class="tab" role="tab" id="tab-unbox" aria-controls="panel-unbox" aria-selected="false" data-tab="unbox">UNBOX — Free</button>
+    <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" data-tab="two">CrewHull 2.0</button>
+    <button class="tab" role="tab" id="tab-proof" aria-controls="panel-proof" aria-selected="false" data-tab="proof">Our Proof</button>
+    <button class="tab" role="tab" id="tab-faq" aria-controls="panel-faq" aria-selected="false" data-tab="faq">FAQ</button>
+  </nav>
+</header>
+<main id="main">
+<section class="panel active" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+  <div class="hero"><div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Are you ready to navigate your crew?</p>
+      <h1>Stop working <span class="accent">alone</span> with AI.</h1>
+      <p class="hero-copy">Own a crew that gets the work done — not one worker you have to supervise. CrewHull is being developed to organize specialized AI workers around one shared goal, from clear plan to coordinated work, review and documented result.</p>
+      <p class="hero-support">You set the direction. Your crew handles only authorized work. True100 vision: crew execution, owner direction, taste and essential approvals.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Get UNBOX free ↗</a>
+        <button class="btn btn-outline" data-go="how">See how it works</button>
+      </div>
+      <div class="statusline"><span class="pill free">UNBOX Vol. 0.1 · Free today</span><span class="pill">CrewHull 2.0 · In development</span><span class="pill">Jan 3 target · Earned, not promised</span><span class="pill">$49 planned · Not for sale</span><span class="pill">Earned today: 0</span></div>
+    </div>
+    <div class="visual" aria-label="Illustrative view of a coordinated project team">
+      <img class="hero-photo" src="/photo1-laptop-bright.webp" alt="CrewHull captain with glass laptop layers" width="1600" height="898"><div class="visual-top"><span><i class="live-dot"></i>Illustrative workroom</span><span>01 / Mission</span></div>
+      <div class="mission"><small>Shared objective</small><strong>Turn an idea into a finished, checked project.</strong></div>
+      <div class="worker-list">
+        <div class="worker"><span class="worker-icon">P</span><span><b>Planner</b><small>Breaks the goal into clear tasks</small></span><span class="state">Plan</span></div>
+        <div class="worker"><span class="worker-icon">W</span><span><b>Specialist</b><small>Completes an assigned task</small></span><span class="state">Build</span></div>
+        <div class="worker"><span class="worker-icon">V</span><span><b>Verifier</b><small>Checks the work separately</small></span><span class="state">Review</span></div>
+      </div>
+      <p class="small" style="color:#aebdb3;margin:15px 2px 0">Concept illustration only. The full autonomous crew is not currently available.</p>
+    </div>
+  </div></div>
+  <div class="section"><div class="wrap">
+    <div class="section-head"><p class="kicker">The idea is simple</p><h2>One mission. Clear responsibilities. Better visibility.</h2><p>A useful project needs more than a good answer. It needs a plan, focused execution, a separate check and a record of what actually happened.</p></div>
+    <div class="grid-3">
+      <article class="card"><div class="iconbox">01</div><h3>Organize the work</h3><p>Start with an objective and turn it into tasks that have clear owners and outcomes.</p></article>
+      <article class="card"><div class="iconbox">02</div><h3>Coordinate specialists</h3><p>Give each worker a defined responsibility instead of asking one assistant to do everything at once.</p></article>
+      <article class="card"><div class="iconbox">03</div><h3>Check and record</h3><p>Review the result, identify what passed or failed, and keep a useful record of the work.</p></article>
+    </div>
+  </div></div>
+  <div class="section" style="padding-top:0"><div class="wrap"><div class="section-head"><p class="kicker">From planning a crew to owning one</p><h2>UNBOX plans. 2.0 is designed to operate.</h2></div><div class="scale-strip"><article class="card"><span class="label free">Available today</span><h3>UNBOX — free planner</h3><p>Job plan, crew blueprint, machine fit and approval gates. No live crew seats; you carry out instructions with compatible AI tools.</p></article><article class="card"><span class="label planned">In development</span><h3>CrewHull 2.0 — planned crew</h3><p>Seven roles, task queue, separate verifier, DONE receipts and owner gates. Not yet released; $49 planned, no advance sale.</p></article></div></div></div>
+  <div class="dark-band"><div class="wrap">
+    <p class="eyebrow">Start with what exists</p><h2>Try the method before you buy anything.</h2>
+    <p>UNBOX Vol. 0.1 is a free planning and instruction package. Use it to organize a project and explore the CrewHull approach with compatible AI tools. No purchase is required.</p>
+    <div class="actions"><a class="btn btn-primary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download UNBOX free ↗</a><button class="btn btn-outline" data-go="two">See the 2.0 plan</button></div>
+  </div></div>
+</section>
 
-.demo{border:1px solid rgba(0,0,0,.08);border-radius:28px;padding:36px;background:#fff;text-align:center}.demo .muted{margin-left:auto;margin-right:auto}.ticket{font-weight:700;font-size:24px;transition:transform .8s ease}.demo.done .ticket{transform:translateX(24px)}.stamp{display:none;color:#0a7d2c;font-size:44px;font-weight:800}.demo.done .stamp{display:block}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
-@media(max-width:1150px){nav .links{display:none}details.mobilenav{display:block}}@media(max-width:760px){details.mobilenav{display:block}.hero{padding-top:118px}main section{padding:64px 6vw}.centerline{font-size:22px}table{display:block;overflow-x:auto;font-size:15px}th,td{padding:10px}body{padding-bottom:84px}.stickycta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:6;gap:10px;padding-bottom:env(safe-area-inset-bottom)}.stickycta a{flex:1;justify-content:center;text-align:center}.stickycta .ghost{background:#fff}img{width:calc(100vw - 24px);max-width:none;margin:24px 0 24px calc(50% - 50vw + 12px);border-radius:20px}.hero img{max-width:none;margin:36px 0 0 calc(50% - 50vw + 12px)}.plate-text{aspect-ratio:13/8}.plate-photo{aspect-ratio:4/3}.pos-hero{object-position:29% 50%}.pos-desk{object-position:18% 50%}.pos-laptop{object-position:60% 50%}.pos-brain{object-position:50% 50%}.pos-hull{object-position:45% 50%}.pos-crew{object-position:18% 50%}.pos-speed{object-position:24% 50%}.pos-dry{object-position:29% 50%}.pos-own{object-position:24% 50%}.pos-code{object-position:18% 50%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+<section class="panel" id="panel-how" role="tabpanel" aria-labelledby="tab-how" hidden>
+  <div class="panel-head"><div class="wrap"><p class="kicker">How it works</p><h1>A team needs more than intelligence. It needs organization.</h1><p class="hero-copy">CrewHull is designed to coordinate specialized AI responsibilities around a shared objective. The planned architecture separates creation, checking, safety and record-keeping.</p></div></div>
+  <div class="content"><div class="wrap">
+    <div class="section-head"><p class="kicker">Seven planned roles</p><h2>Different jobs. One coordinated workflow.</h2><p>These describe the planned CrewHull 2.0 architecture. They are not a claim that a complete seven-role autonomous product is currently operational.</p></div>
+    <div class="grid-2">
+      <article class="card role-card"><div class="iconbox">01</div><div><h3>Captain</h3><p>Mission coordinator. Receives owner direction, coordinates progress and reports earned status.</p></div></article>
+      <article class="card role-card"><div class="iconbox">02</div><div><h3>Verifier</h3><p>Independent checker. Checks completed work separately from its producer.</p></div></article>
+      <article class="card role-card"><div class="iconbox">03</div><div><h3>Planner</h3><p>Organizer. Breaks objectives into tasks, dependencies and assignments.</p></div></article>
+      <article class="card role-card"><div class="iconbox">04</div><div><h3>Builder</h3><p>Creator. Carries out assigned work and produces deliverables.</p></div></article>
+      <article class="card role-card"><div class="iconbox">05</div><div><h3>Scout / Research</h3><p>Information finder. Gathers research and useful material for the mission.</p></div></article>
+      <article class="card role-card"><div class="iconbox">06</div><div><h3>Keeper</h3><p>Record holder. Maintains project records, receipts, memory and history.</p></div></article>
+      <article class="card role-card"><div class="iconbox">07</div><div><h3>Gatekeeper</h3><p>Permission guardian. Protects owner approval boundaries.</p></div></article>
+    </div>
+  </div></div>
+  <div class="dark-band"><div class="wrap"><p class="eyebrow">The planned job flow</p><h2>From instruction to reviewed result.</h2>
+    <div class="steps">
+      <div class="step"><b>01</b><strong>Job received</strong><span>You submit an objective.</span></div>
+      <div class="step"><b>02</b><strong>Producer</strong><span>A worker creates the requested output.</span></div>
+      <div class="step"><b>03</b><strong>Verifier</strong><span>A separate system checks the result.</span></div>
+      <div class="step"><b>04</b><strong>Safety check</strong><span>Restricted actions require authorization.</span></div>
+      <div class="step"><b>05</b><strong>Ledger</strong><span>Results and activity are recorded.</span></div>
+      <div class="step"><b>06</b><strong>Job complete</strong><span>The reviewed result is returned.</span></div>
+    </div>
+    <p class="small" style="color:#aebdb3;margin-top:18px">This is the planned workflow, not a demonstration of a live autonomous crew.</p>
+  </div></div>
+  <div class="section"><div class="wrap two-col">
+    <div><p class="kicker">Owner stays in control</p><h2>Automation with clear boundaries.</h2><p class="intro">The objective is to automate authorized work while leaving important decisions with the owner. Spending money, signing into accounts, publishing content and deleting information require explicit authorization.</p></div>
+    <div class="callout"><strong>Build something you can keep.</strong><p>Your projects and finished work belong to you, subject to applicable software and content rights. CrewHull does not promise income or guaranteed commercial results.</p></div>
+  </div></div>
+</section>
 
-.prose{color:#424245;font-size:clamp(17px,2.2vw,21px);line-height:1.6;max-width:860px}
-.prose p{margin:0 auto 18px}.prose strong{color:#1d1d1f}
-.ticklist{list-style:none;padding:0;margin:22px auto;max-width:760px;text-align:left}
-.ticklist li{color:#424245;font-size:18px;line-height:1.55;padding:10px 0 10px 34px;position:relative;border-bottom:1px solid rgba(0,0,0,.06)}
-.ticklist li::before{content:"\2713";color:#0a7d2c;font-weight:700;position:absolute;left:4px}
-.card ul{margin:0;padding-left:20px;color:#6e6e73;line-height:1.6;font-size:17px}
-.card li{margin-bottom:8px}
-.faq{max-width:860px;margin:0 auto;text-align:left}
-.faq h3{font-size:22px;margin:30px 0 8px;letter-spacing:-.01em}
-.faq p{color:#424245;font-size:18px;line-height:1.6;margin:0}
-.faq a,.prose a,.card a{color:#0066cc}
-.smallprint{color:#6e6e73;font-size:15px;line-height:1.6;max-width:820px;text-align:center;overflow-wrap:anywhere}
-.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-footer nav{position:static;background:none;border:none;padding:0;display:block;backdrop-filter:none}
-footer nav a{margin:0 8px;padding:8px 4px}
-.tagline{font-size:clamp(20px,3vw,30px);font-weight:700;letter-spacing:-.015em;text-align:center;margin:18px auto}
-.flowstep{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:24px;padding:26px;box-shadow:0 4px 24px rgba(0,0,0,.05)}
-.flowstep h3{margin:0 0 8px;font-size:20px;letter-spacing:.02em}
-.flowstep p{color:#6e6e73;line-height:1.55;font-size:17px;margin:0}
-@media(max-width:760px){.ticklist li{font-size:17px}.faq p{font-size:17px}}
-</style></head><body><a class="skip" href="#main">Skip to content</a><nav aria-label="Main"><a class="logo" href="./" style="margin:0;text-decoration:none">Crew<b>Hull</b></a><div class="links"><a href="how-it-works/">How It Works</a><a href="what-you-can-build/">What You Can Build</a><a href="technology/">Technology</a><a href="unbox/">UNBOX — Free</a><a href="crew-hull-2/">CrewHull 2.0</a><a href="proof/">Our Proof</a><a href="faq/">FAQ</a></div><details class="mobilenav"><summary>Menu</summary><div><a href="how-it-works/">How It Works</a><a href="what-you-can-build/">What You Can Build</a><a href="technology/">Technology</a><a href="unbox/">UNBOX — Free</a><a href="crew-hull-2/">CrewHull 2.0</a><a href="proof/">Our Proof</a><a href="faq/">FAQ</a></div></details></nav><main id="main"><header class="hero"><p class=kicker>INTRODUCING CREWHULL</p><h1>Stop asking AI for answers.<br>Start building things with it.</h1><p class="lede">Most AI tools help you think, write, and research. CrewHull is being developed to take the next step: organizing specialized AI workers into coordinated teams that can help complete projects, verify results, and keep track of the work.</p><div class="prose"><p>You set the direction. Your crew handles the work it is authorized to perform.</p></div><div class="cta"><a class="btn" href="unbox/">Explore UNBOX — Free</a><a class="btn ghost" href="crew-hull-2/">Discover CrewHull 2.0</a></div><p class="smallprint" style="margin-top:20px">UNBOX is available today as a free planning package. CrewHull 2.0 is in development and is not yet available for purchase. Earned today: 0.</p><img loading="eager" decoding="async" width="2048" height="1152" class="plate-photo pos-laptop" src="photo1-laptop-bright.webp" alt="Illustration of a glass laptop shown in floating layers, with a small robot captain on its screen in front of a futuristic city"></header><section><h2>One mission. A coordinated AI crew.</h2><div class="prose"><p>A successful project takes more than generating an answer. It requires planning, execution, verification, and accountability.</p><p>CrewHull is designed to bring those responsibilities together in one organized workflow.</p></div><div class="grid"><div class="card"><h3>Organize</h3><p>Turn your objective into structured tasks.</p></div><div class="card"><h3>Execute</h3><p>Assign specialized workers to defined responsibilities.</p></div><div class="card"><h3>Verify</h3><p>Check the results and record what was completed.</p></div></div><img loading="lazy" decoding="async" width="2048" height="1152" class="plate-photo pos-hull" src="photo3-hull-world-bright.webp" alt="Illustration of a ship-like hull under a glass dome, with small robots working at stations in a miniature landscape and a large screen showing a sunrise"><div class="cta"><a class="btn" href="how-it-works/">Explore How It Works</a></div></section><section><h2>Your ideas determine what your crew works on.</h2><div class="prose"><p>From digital products and publishing to research and business operations, CrewHull is designed around the projects you choose.</p></div><div class="grid"><div class="card"><h3>Websites &amp; Digital Products</h3><p></p></div><div class="card"><h3>Content &amp; Publishing</h3><p></p></div><div class="card"><h3>Research &amp; Analysis</h3><p></p></div><div class="card"><h3>Business Operations</h3><p></p></div><div class="card"><h3>Financial Administration</h3><p></p></div><div class="card"><h3>Creative Studio</h3><p></p></div></div><div class="prose"><p>These are proposed applications, not currently available CrewHull services.</p></div><div class="cta"><a class="btn" href="what-you-can-build/">Explore What You Can Build</a></div></section><section><h2>Start with UNBOX. No purchase required.</h2><div class="prose"><p>UNBOX Vol. 0.1 is a free planning and instruction package that helps you organize a project, select an AI configuration, and work through your first job.</p><p>You can explore the CrewHull approach before spending money.</p></div><div class="cta"><a class="btn" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip">DOWNLOAD UNBOX FREE</a></div></section><section><h2>From planning to coordinated execution.</h2><div class="prose"><p>CrewHull 2.0 is the planned next stage: a coordinated AI system designed around specialized roles, independent verification, project memory, safety controls, and recovery.</p><p>Planned price: $49 one time. Third-party AI and computing services may have separate costs.</p><p>CrewHull 2.0 is not yet available for purchase.</p></div><div class="cta"><a class="btn" href="crew-hull-2/">EXPLORE CREWHULL 2.0</a></div></section><section><h2>We believe in showing the work.</h2><div class="prose"><p>Build it. Test it. Verify it. Show the evidence.</p><p>Explore our development examples and see what exists today, what has been tested, and what remains under development.</p></div><div class="cta"><a class="btn" href="proof/">EXPLORE OUR PROOF</a></div></section><section><h2>Your AI. Your Crew. Your Work.</h2><div class="prose"><p>Start with a free planner. Explore the technology. Decide what you want to build.</p></div><div class="cta"><a class="btn" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip">GET UNBOX FREE</a><a class="btn ghost" href="crew-hull-2/">Explore CrewHull 2.0</a></div></section></main><footer><p class="tagline">CREWHULL</p><p><strong>Your AI. Your Crew. Your Work.</strong></p><p>CrewHull is developing tools for coordinated AI-assisted work.</p><p>UNBOX Vol. 0.1 is currently available as a free planning package. CrewHull 2.0 remains under development and is not available for purchase.</p><nav aria-label="Footer"><a href="./">Home</a><a href="how-it-works/">How It Works</a><a href="what-you-can-build/">What You Can Build</a><a href="technology/">Technology</a><a href="unbox/">UNBOX — Free</a><a href="crew-hull-2/">CrewHull 2.0</a><a href="proof/">Our Proof</a><a href="faq/">FAQ</a></nav><p><a href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip">Download UNBOX</a> · <a href="crew-hull-2/">CrewHull 2.0</a> · <a href="https://github.com/ssdarwich2026-pixel/crewhull-preview">GitHub Repository</a> · <a href="https://github.com/ssdarwich2026-pixel/crewhull-preview/issues">GitHub Issues</a></p><p>© 2026 CrewHull. All rights reserved.</p><p>All planned features, performance targets, pricing intentions, and modeled estimates are identified as such. Third-party services may have separate costs and terms.</p></footer></body></html>
+<section class="panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build" hidden>
+  <div class="panel-head"><div class="wrap"><p class="kicker">What you can build</p><h1>One system. Many possibilities.</h1><p class="hero-copy">A website is just one example. CrewHull is designed around the objectives you choose and the work those objectives require.</p></div></div>
+  <div class="content"><div class="wrap">
+    <div class="grid-3">
+      <article class="card"><div class="iconbox">⌘</div><h3>Websites & digital products</h3><p>Plan and develop websites, landing pages, online tools and digital products.</p></article>
+      <article class="card"><div class="iconbox">✎</div><h3>Content & publishing</h3><p>Develop articles, scripts, books, videos and social content. Keep human approval in control of publishing.</p></article>
+      <article class="card"><div class="iconbox">⌕</div><h3>Research & analysis</h3><p>Organize research, compare information, prepare reports and preserve supporting sources.</p></article>
+      <article class="card"><div class="iconbox">▤</div><h3>Business operations</h3><p>Manage project tasks, organize records, prepare follow-ups and maintain operational documentation.</p></article>
+      <article class="card"><div class="iconbox">$</div><h3>Financial administration</h3><p>Prepare budgets, organize bills and assemble financial documents. Financial transactions and spending remain under your control.</p></article>
+      <article class="card"><div class="iconbox">✦</div><h3>Creative studio</h3><p>Coordinate video production, audio projects, graphics and other creative work.</p></article>
+    </div>
+    <div class="callout"><strong>Have a different idea? Good.</strong><p>You choose the objective. The CrewHull vision is to organize the work around it. These are proposed applications, not currently available CrewHull services.</p></div>
+    <div class="actions"><button class="btn btn-light" data-go="unbox">Explore the free UNBOX package</button></div>
+  </div></div>
+</section>
+
+<section class="panel" id="panel-tech" role="tabpanel" aria-labelledby="tab-tech" hidden>
+  <div class="panel-head"><div class="wrap"><p class="kicker">Technology</p><h1>Flexible AI. Coordinated work. Your choice of resources.</h1><p class="hero-copy">CrewHull is being designed to work with different AI models and computing resources rather than depending permanently on one provider.</p></div></div>
+  <div class="content"><div class="wrap">
+    <div class="section-head"><p class="kicker">Design principles</p><h2>Built around practical choices.</h2></div>
+    <div class="grid-3">
+      <article class="card"><h3>Local-first where supported</h3><p>Keep suitable work and resources close to the user when the setup allows it.</p></article>
+      <article class="card"><h3>Flexible model choice</h3><p>Support different AI models and providers as integrations are completed.</p></article>
+      <article class="card"><h3>Reusable project context</h3><p>Preserve useful information so work does not need to start from zero every time.</p></article>
+      <article class="card"><h3>Independent verification</h3><p>Separate the creation of work from the process that checks it.</p></article>
+      <article class="card"><h3>Transparent activity</h3><p>Keep records of tasks, results and important decisions.</p></article>
+      <article class="card"><h3>Human approval</h3><p>Require authorization for sensitive actions and consequential decisions.</p></article>
+    </div>
+    <hr>
+    <div class="section-head"><p class="kicker">Match resources to the job</p><h2>Three configuration approaches.</h2><p>Choose resources according to the project rather than spending more than the work requires.</p></div>
+    <div class="grid-3">
+      <article class="card"><span class="label">THIN</span><h3>Lightweight</h3><p>A smaller configuration for straightforward projects and limited resources.</p></article>
+      <article class="card"><span class="label">HYBRID</span><h3>Balanced</h3><p>A combination of local and external AI resources.</p></article>
+      <article class="card"><span class="label">FAT</span><h3>More capacity</h3><p>A more powerful configuration for demanding projects.</p></article>
+    </div>
+  </div></div>
+  <div class="dark-band"><div class="wrap"><p class="eyebrow">Integration concept</p><h2>Connect applications. Coordinate the work.</h2><p>CrewHull is being designed with API and MCP integration interfaces so compatible applications and AI assistants can submit jobs, receive results and interact with the planned workflow.</p>
+    <div class="steps" class="steps steps-5">
+      <div class="step"><b>01</b><strong>Submit</strong><span>Application sends a job.</span></div>
+      <div class="step"><b>02</b><strong>Organize</strong><span>CrewHull structures the request.</span></div>
+      <div class="step"><b>03</b><strong>Complete</strong><span>Worker performs the task.</span></div>
+      <div class="step"><b>04</b><strong>Verify</strong><span>Verifier checks the result.</span></div>
+      <div class="step"><b>05</b><strong>Return</strong><span>Approved result is delivered.</span></div>
+    </div>
+    <p class="small" style="color:#aebdb3;margin-top:18px">A prototype has been tested locally. Hosted services and production integrations are not yet available.</p>
+  </div></div>
+  <div class="section"><div class="wrap two-col">
+    <div><p class="kicker">The touchdown experience</p><h2>Your crew works. You remain the captain.</h2><p class="intro">The long-term vision includes controlled browser access, approved file operations, integrity checks, system health monitoring, recovery after interruptions, activity records, permission management and an emergency stop.</p></div>
+    <div class="callout"><strong>Security comes before release.</strong><p>These capabilities must be tested before release. Sensitive actions require explicit authorization. AI subscriptions, API usage and computing resources may have separate costs.</p></div>
+  </div></div>
+</section>
+
+<section class="panel" id="panel-unbox" role="tabpanel" aria-labelledby="tab-unbox" hidden>
+  <div class="panel-head"><div class="wrap"><p class="kicker">Free product · Vol. 0.1</p><h1>Meet UNBOX. Your free starting point for CrewHull.</h1><p class="hero-copy">UNBOX is a project-planning and instruction package that helps you organize a project, choose an appropriate AI configuration and work through your first job.</p>
+    <div class="actions"><a class="btn btn-light" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download UNBOX free ↗</a><a class="btn" style="background:white;color:var(--ink);border:1px solid var(--line)" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/tag/unbox-vol-0.1" target="_blank" rel="noopener">View official release ↗</a></div>
+  </div></div>
+  <div class="content"><div class="wrap two-col">
+    <div><p class="kicker">Inside the package</p><h2>A practical way to get started.</h2>
+      <div class="faq-list">
+        <details class="faq-item" open><summary>Project planning</summary><p>Organize the objective, tasks and next steps before you begin.</p></details>
+        <details class="faq-item"><summary>AI configuration guidance</summary><p>Explore Thin, Hybrid and Fat resource-choice approaches.</p></details>
+        <details class="faq-item"><summary>First-job walkthrough</summary><p>Use instructions to work through an initial project with compatible AI tools.</p></details>
+        <details class="faq-item"><summary>Project documentation</summary><p>Keep useful project information, manifests and handoffs together.</p></details>
+        <details class="faq-item"><summary>Safety and approvals</summary><p>Use clear guidelines for actions that need human authorization.</p></details>
+      </div>
+    </div>
+    <div>
+      <div class="price-card"><span class="label free">Available now</span><div class="price">FREE</div><p>UNBOX Vol. 0.1<br>Planning and instruction package</p><hr style="border-color:rgba(255,255,255,.15)">
+        <p><b>50 files</b><br>Approximately 98 KB (98,042 bytes)</p>
+        <p class="fine">SHA-256: 901e7a83…151fe</p>
+        <a class="btn btn-primary" style="width:100%;margin-top:8px" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Get the free package ↗</a>
+      </div>
+      <div class="callout"><strong>What UNBOX does—and does not do</strong><p>UNBOX helps you plan and organize the work. You use the instructions and compatible AI tools to carry out the project. It does not currently provide an autonomous seven-role crew or automatically complete projects for you.</p></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+  <div class="panel-head"><div class="wrap"><p class="kicker">The planned next stage</p><h1>From project planning to coordinated execution.</h1><p class="hero-copy">UNBOX helps you organize your project. CrewHull 2.0 is being developed to take the next step: coordinating specialized AI workers to execute tasks, verify results, maintain project information and record completed work.</p></div></div>
+  <div class="content"><div class="wrap">
+    <div class="grid-2">
+      <article class="card"><span class="label free">Available now</span><h2 style="font-size:30px;margin-top:14px">UNBOX Vol. 0.1</h2><p>Planning package. You use compatible AI tools and supervise the work.</p></article>
+      <article class="card"><span class="label planned">In development</span><h2 style="font-size:30px;margin-top:14px">CrewHull 2.0</h2><p>Planned coordinated AI system with specialized workers, a separate verifier and integrated controls.</p></article>
+    </div>
+    <div style="margin-top:25px" class="tablewrap"><table>
+      <thead><tr><th>Feature</th><th>UNBOX</th><th>CrewHull 2.0</th></tr></thead>
+      <tbody>
+        <tr><td>Price</td><td>Free</td><td>Planned $49 one time</td></tr>
+        <tr><td>Purpose</td><td>Planning package</td><td>Coordinated AI system</td></tr>
+        <tr><td>Work execution</td><td>User-supervised</td><td>Planned specialized workers</td></tr>
+        <tr><td>Verification</td><td>User checks results</td><td>Planned separate verifier</td></tr>
+        <tr><td>Memory</td><td>Project documents</td><td>Planned project memory</td></tr>
+        <tr><td>Activity records</td><td>User-maintained</td><td>Planned system ledger</td></tr>
+        <tr><td>Safety</td><td>Guidelines</td><td>Planned integrated controls</td></tr>
+        <tr><td>Recovery</td><td>Manual</td><td>Planned recovery system</td></tr>
+      </tbody>
+    </table></div>
+    <div class="two-col" style="margin-top:24px">
+      <div class="price-card"><span class="label planned">Planned pricing</span><div class="price">$49</div><p>One time. No recurring CrewHull subscription is planned.</p><p class="fine">External AI providers, API usage and computing services may have separate charges.</p></div>
+      <div class="callout"><strong>Development target: January 3, 2027</strong><p>This is a target, not a release promise. The decision will depend on completed testing, verification, required review and owner approval. Check back for the verdict.</p></div>
+      <div class="card"><span class="label planned">Not available for purchase</span><h3>Why isn't it for sale yet?</h3><p>CrewHull 2.0 will only be considered for release after required testing, verification, any required legal review and owner approval. There will be no advance sale of an unproven product.</p><p style="margin-top:12px">When released, the intended purchase terms include no refunds. Final terms must be displayed clearly before any purchase is accepted.</p></div>
+    </div>
+    <div class="actions"><button class="btn btn-light" data-go="unbox">Try UNBOX first</button><button class="btn" style="border:1px solid var(--line);background:white" data-go="proof">Review the proof standard</button></div>
+  </div></div>
+</section>
+
+<section class="panel" id="panel-proof" role="tabpanel" aria-labelledby="tab-proof" hidden>
+  <div class="panel-head"><div class="wrap"><p class="kicker">Our proof</p><h1>Don't take our word for it. Examine the work.</h1><p class="hero-copy">Trust should come from evidence, not adjectives. Build it. Test it. Verify it. Show the evidence.</p></div></div>
+  <div class="content"><div class="wrap">
+    <div class="proof-meter"><div class="proof-zero">0</div><p><b>Earned today.</b><br>Current published product status: UNBOX Vol. 0.1 is available as a free planning package. CrewHull 2.0 remains in development. No 2.0 capabilities are being presented here as independently verified production features.</p></div>
+    <div class="section" style="padding-bottom:25px"><div class="section-head"><p class="kicker">What we measure</p><h2>Every claim gets a status.</h2></div>
+      <div class="grid-3">
+        <article class="card"><span class="label">Prototype</span><h3>Working models</h3><p>Show what has been built and the conditions under which it runs.</p></article>
+        <article class="card"><span class="label">Internal test</span><h3>Test results</h3><p>Record the test, its scope, the outcome and any known limitations.</p></article>
+        <article class="card"><span class="label">Modelled</span><h3>Estimates</h3><p>Label projections as estimates—not as completed or verified results.</p></article>
+        <article class="card"><span class="label">Independent</span><h3>External verification</h3><p>Identify who checked the capability and what evidence supports the result.</p></article>
+        <article class="card"><span class="label">Production</span><h3>Released features</h3><p>Only describe a feature as production-ready when it has earned that status.</p></article>
+      </div>
+    </div>
+    <div class="callout"><strong>Our standard</strong><p>Never describe an internal test as independent verification. Never describe a prototype as production-ready. Never describe a planned feature as currently operational.</p></div>
+    <div class="section" style="padding-top:28px"><div class="section-head"><p class="kicker">Living examples</p><h2>See work beyond the pitch.</h2></div>
+      <div class="grid-2">
+        <article class="card"><h3>CrewHull website</h3><p>The website itself is one example of the development work.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/" target="_blank" rel="noopener">Visit crewhull.com ↗</a></p></article>
+        <article class="card"><h3>Afghan Kitchen Table</h3><p>A digital publishing example developed as part of the broader project work.</p><p style="margin-top:12px"><a class="inline-link" href="https://theafghankitchentable.blogspot.com/" target="_blank" rel="noopener">Visit the food blog ↗</a></p></article>
+      </div>
+    </div>
+    <div class="dark-band" style="border-radius:24px"><p class="eyebrow">The 1,000-project vision</p><h2>Think bigger. Start smaller.</h2><p>Imagine experimenting with many small projects without building an entirely new organization around each one. Some ideas will fail. Some will teach us something useful. Others may grow into successful products. This is a long-term ambition—not a promise of financial results or a currently available feature.</p></div>
+  </div></div>
+</section>
+
+<section class="panel" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq" hidden>
+  <div class="panel-head"><div class="wrap"><p class="kicker">FAQ</p><h1>Questions, answered plainly.</h1><p class="hero-copy">The important details about what exists today, what is being developed and what it may cost.</p></div></div>
+  <div class="content"><div class="wrap faq-list">
+    <details class="faq-item"><summary>What exactly is CrewHull?</summary><p>CrewHull is a developing AI orchestration platform designed to organize specialized AI workers into coordinated teams that can perform tasks, verify results and maintain project records.</p></details>
+    <details class="faq-item"><summary>Is CrewHull just another chatbot?</summary><p>No. Its long-term objective is to coordinate multiple specialized AI responsibilities rather than relying on a single conversational assistant.</p></details>
+    <details class="faq-item"><summary>Can I use CrewHull today?</summary><p>You can download and use UNBOX Vol. 0.1 today. The autonomous CrewHull 2.0 system is still in development.</p></details>
+    <details class="faq-item"><summary>Is CrewHull 2.0 available for purchase?</summary><p>No. The planned price is $49 one time. The product will only be offered after required testing, verification, any required legal review and owner approval.</p></details>
+    <details class="faq-item"><summary>Will I need to pay monthly?</summary><p>No recurring CrewHull subscription is planned. External AI providers and computing services may have their own charges.</p></details>
+    <details class="faq-item"><summary>Do I need an expensive computer?</summary><p>Not necessarily. Requirements depend on your chosen AI models, hardware and project.</p></details>
+    <details class="faq-item"><summary>Can I use different AI models?</summary><p>The architecture is being designed to support multiple providers and local models. Actual compatibility depends on completed integrations.</p></details>
+    <details class="faq-item"><summary>Will CrewHull work without my supervision?</summary><p>The goal is to automate routine tasks while keeping important decisions under your control.</p></details>
+    <details class="faq-item"><summary>How does CrewHull prevent mistakes?</summary><p>The planned system separates the creation of work from its verification. Results must pass the appropriate checks before being marked complete.</p></details>
+    <details class="faq-item"><summary>Can CrewHull make me money?</summary><p>CrewHull is a tool, not an investment or guaranteed income opportunity. Commercial results depend on execution, market demand and other factors.</p></details>
+    <details class="faq-item"><summary>Where can I download UNBOX?</summary><p>Through the <a class="inline-link" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">official CrewHull UNBOX download ↗</a>.</p></details>
+    <details class="faq-item"><summary>Where can I follow development?</summary><p>Through the <a class="inline-link" href="https://crewhull.com/" target="_blank" rel="noopener">official website</a>, <a class="inline-link" href="https://github.com/ssdarwich2026-pixel/crewhull-preview" target="_blank" rel="noopener">GitHub repository</a> and <a class="inline-link" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p></details>
+  </div></div>
+</section>
+</main>
+<footer class="site-footer"><div class="footer-inner">
+  <div><img class="footer-logo" src="/icon-192.png" alt="CrewHull ship logo" width="44" height="44"><div class="footer-brand">CrewHull</div><div>Your AI. Your Crew. Your Work.</div><p class="small">A developing platform for coordinated AI-assisted work.</p></div>
+  <div><div class="footer-links">
+    <a href="#" data-tab-link="home">Home</a><a href="#" data-tab-link="how">How It Works</a><a href="#" data-tab-link="build">What You Can Build</a><a href="#" data-tab-link="tech">Technology</a><a href="#" data-tab-link="unbox">UNBOX</a><a href="#" data-tab-link="two">CrewHull 2.0</a><a href="#" data-tab-link="proof">Our Proof</a><a href="#" data-tab-link="faq">FAQ</a>
+  </div><p class="small">UNBOX Vol. 0.1 is currently available as a free planning package. CrewHull 2.0 remains under development and is not available for purchase. Planned features, pricing intentions and modeled estimates are identified as such. Third-party services may have separate costs and terms.</p><p class="small">© 2026 CrewHull. Are you ready to navigate your crew?</p></div>
+</div></footer>
+<script>
+(function(){
+ const tabs=[...document.querySelectorAll('[role="tab"][data-tab]')];
+ const panels=[...document.querySelectorAll('[role="tabpanel"]')];
+ function activate(name,focusTab){
+   const tab=tabs.find(t=>t.dataset.tab===name)||tabs[0];
+   tabs.forEach(t=>t.setAttribute('aria-selected',String(t===tab)));
+   panels.forEach(p=>{const on=p.id===tab.getAttribute('aria-controls');p.classList.toggle('active',on);p.hidden=!on;});
+   if(focusTab)tab.focus();
+   document.querySelector('.tabrail').scrollTo({left:Math.max(0,tab.offsetLeft-90),behavior:'smooth'});
+   window.scrollTo({top:0,behavior:'smooth'});
+   history.replaceState(null,'','#'+name);
+ }
+ tabs.forEach((tab,i)=>{
+   tab.addEventListener('click',()=>activate(tab.dataset.tab,false));
+   tab.addEventListener('keydown',e=>{
+     if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key))return;
+     e.preventDefault();let n=i;
+     if(e.key==='ArrowRight')n=(i+1)%tabs.length;
+     if(e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;
+     if(e.key==='Home')n=0;if(e.key==='End')n=tabs.length-1;
+     activate(tabs[n].dataset.tab,true);
+   });
+ });
+ document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>activate(b.dataset.go,false)));
+ document.querySelectorAll('[data-tab-link]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();activate(a.dataset.tabLink,false)}));
+ const hash=location.hash.slice(1);if(hash&&tabs.some(t=>t.dataset.tab===hash))activate(hash,false);
+})();
+</script>
+</body>
+</html>
