@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101820">
-<title>CrewHull — Are You Ready to Navigate Your Crew?</title>
-<meta name="description" content="Own a crew that gets the work done. UNBOX free today; CrewHull 2.0 in development, $49 planned, January 3 target earned not promised.">
+<meta name="theme-color" content="#fbfbfd">
+<title>CrewHull — One AI can help. A crew can organize the work.</title>
+<meta name="description" content="New to AI? One AI can help. A crew can organize the work. Try free UNBOX today; CrewHull 2.0 is planned at $49, not for sale yet, January 3 target earned not promised. Earned today: 0.">
 <link rel="canonical" href="https://crewhull.com/">
 <meta property="og:title" content="CrewHull — Are You Ready to Navigate Your Crew?">
-<meta property="og:description" content="Own a crew that gets the work done. UNBOX free today. CrewHull 2.0 in development.">
+<meta property="og:description" content="Rent a worker you supervise, or own a crew that finishes the job? Test free UNBOX first. CrewHull 2.0 planned $49, not for sale yet.">
 <meta property="og:image" content="https://crewhull.com/photo1-laptop-bright.webp">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <style>
 :root{
   --ink:#14221d;--muted:#617069;--paper:#f6f7f2;--white:#fff;
-  --green:#a9e36b;--green-dark:#1e6a43;--line:#dfe5dc;
+  --green:#0071e3;--green-dark:#1e6a43;--line:#dfe5dc;
   --night:#101d19;--night-2:#1a2b24;--gold:#f1c879;
   --shadow:0 18px 55px rgba(17,38,27,.10);--radius:24px;
 }
@@ -24,7 +24,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button{font:inherit}
-.skip{position:absolute;left:-999px;top:8px;background:var(--green);padding:12px 16px;border-radius:10px;z-index:100}
+.skip{position:absolute;left:-999px;top:8px;background:var(--green);color:#fff;padding:12px 16px;border-radius:10px;z-index:100}
 .skip:focus{left:12px}
 .site-header{position:sticky;top:0;z-index:30;background:rgba(16,29,25,.96);backdrop-filter:blur(18px);color:white;border-bottom:1px solid rgba(255,255,255,.10)}
 .topline{max-width:1180px;margin:auto;padding:15px 26px 12px;display:flex;align-items:center;justify-content:space-between;gap:20px}
@@ -42,7 +42,7 @@ main{min-height:75vh}
 @keyframes appear{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
 .wrap{max-width:1120px;margin:auto;padding:0 28px}
 .hero{background:var(--night);color:white;padding:76px 0 66px;overflow:hidden;position:relative}
-.hero:after{content:"";position:absolute;width:600px;height:600px;border-radius:50%;right:-170px;top:-280px;background:radial-gradient(circle,rgba(169,227,107,.18),transparent 68%);pointer-events:none}
+.hero:after{content:"";position:absolute;width:600px;height:600px;border-radius:50%;right:-170px;top:-280px;background:radial-gradient(circle,rgba(0,113,227,.10),transparent 68%);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center;position:relative;z-index:1}
 .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--green);font-weight:800;margin:0 0 18px}
 h1{font-size:clamp(42px,6.2vw,76px);line-height:.99;letter-spacing:-.065em;margin:0 0 24px;max-width:760px}
@@ -53,24 +53,24 @@ h1 .accent{color:var(--green)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px;border:1px solid transparent;cursor:pointer;transition:transform .18s,background .18s}
 .btn:hover{transform:translateY(-2px)}
 .btn-primary{background:var(--green);color:var(--night)}
-.btn-primary:hover{background:#c0f18a}
+.btn-primary:hover{background:#0077ed}
 .btn-outline{border-color:rgba(255,255,255,.32);color:#fff;background:transparent}
 .btn-outline:hover{background:rgba(255,255,255,.08)}
 .btn-light{background:var(--night);color:white}
 .btn-light:hover{background:#254035}
 .statusline{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
 .pill{border:1px solid rgba(255,255,255,.18);color:#d9e4dc;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:650}
-.pill.free{border-color:rgba(169,227,107,.55);color:var(--green)}
+.pill.free{border-color:rgba(0,113,227,.45);color:var(--green)}
 .visual{background:linear-gradient(145deg,#263c31,#14231d);border:1px solid rgba(255,255,255,.15);border-radius:30px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.25);min-height:350px;position:relative}
 .visual-top{display:flex;justify-content:space-between;align-items:center;color:#d7e3da;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-.live-dot{width:8px;height:8px;background:var(--green);border-radius:50%;display:inline-block;margin-right:7px;box-shadow:0 0 0 5px rgba(169,227,107,.12)}
+.live-dot{width:8px;height:8px;background:var(--green);border-radius:50%;display:inline-block;margin-right:7px;box-shadow:0 0 0 5px rgba(0,113,227,.12)}
 .mission{margin:25px 0 16px;padding:17px;border-radius:17px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}
 .mission small{color:#b8c8bd;text-transform:uppercase;letter-spacing:.1em;font-size:10px;font-weight:800}
 .mission strong{display:block;color:white;font-size:19px;line-height:1.25;margin-top:7px}
 .worker-list{display:grid;gap:9px}
 .worker{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:10px 12px;border-radius:14px;color:#eef4ef;font-size:13px}
-.worker-icon{width:31px;height:31px;border-radius:10px;background:rgba(169,227,107,.15);color:var(--green);display:grid;place-items:center;font-weight:900}
-.worker small{display:block;color:#aebdb3;font-size:11px;margin-top:2px}
+.worker-icon{width:31px;height:31px;border-radius:10px;background:rgba(0,113,227,.12);color:var(--green);display:grid;place-items:center;font-weight:900}
+.worker small{display:block;color:#6e6e73;font-size:11px;margin-top:2px}
 .worker .state{margin-left:auto;color:var(--green);font-size:10px;text-transform:uppercase;letter-spacing:.08em;font-weight:800}
 .section{padding:70px 0}
 .section-head{max-width:760px;margin:0 auto 32px;text-align:center}
@@ -133,11 +133,11 @@ details.faq-item p{color:var(--muted);font-size:15px;line-height:1.7;margin:0 0 
 .footer-links{display:flex;flex-wrap:wrap;gap:15px}
 .footer-links a{color:#405448;text-decoration:none}
 .footer-links a:hover{text-decoration:underline}
-.small{font-size:12px;color:#758278;line-height:1.6}
+.small{font-size:12px;color:#5a5a5e;line-height:1.6}
 .inline-link{color:var(--green-dark);font-weight:800}
 hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 .tab-hint{font-size:12px;color:#9fb0a4;margin-left:auto;white-space:nowrap;padding:10px 8px}
-:focus-visible{outline:3px solid #9bdc64;outline-offset:3px}
+:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:34px}.visual{max-width:600px}.steps{grid-template-columns:repeat(3,1fr)}.grid-3{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){
  .topline{padding:12px 16px}.header-note{display:none}.tabrail{padding:0 12px 10px;gap:5px}.tab{font-size:12px;padding:10px 12px}
@@ -153,13 +153,65 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 .brand-mark{overflow:hidden;padding:0}.brand-mark img{width:100%;height:100%;object-fit:cover;display:block}.hero-photo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block;margin-bottom:16px}.scale-strip{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}@media(max-width:600px){.scale-strip{grid-template-columns:1fr}}
 .footer-logo{width:44px;height:44px;border-radius:12px;object-fit:cover;display:block;margin-bottom:10px}
 .steps-5{grid-template-columns:repeat(5,1fr)}@media(max-width:600px){.steps-5{grid-template-columns:1fr 1fr}}.tablewrap{overflow-x:auto}
+
+/* Simon 2026-12-30: Apple-like white build, differentiate from neon green/black AI look */
+:root{--ink:#1d1d1f;--muted:#6e6e73;--paper:#fbfbfd;--white:#fff;--green:#0071e3;--green-dark:#0060c9;--line:#d2d2d7;--night:#1d1d1f;--night-2:#f5f5f7;--gold:#b25e09;--shadow:0 12px 40px rgba(0,0,0,.08)}
+body{background:#fbfbfd;color:#1d1d1f}
+.site-header{background:rgba(251,251,253,.88);color:#1d1d1f;border-bottom:1px solid rgba(0,0,0,.08)}
+.brand{color:#1d1d1f}.brand em{color:#0071e3}
+.tab{color:#424245}.tab:hover{background:rgba(0,0,0,.05);color:#1d1d1f}
+.tab[aria-selected="true"]{background:#1d1d1f;color:#fff}
+.hero{background:linear-gradient(180deg,#fff 0%,#f5f5f7 100%);color:#1d1d1f;padding:64px 0 56px}
+.hero:after{background:radial-gradient(circle,rgba(0,113,227,.10),transparent 68%)}
+.hero-copy{color:#424245}.hero-support{color:#6e6e73}
+.kicker,.eyebrow{color:#0071e3}
+.btn-primary{background:#0071e3;color:#fff}.btn-primary:hover{background:#0077ed}
+.btn-outline{border-color:#d2d2d7;color:#0066cc;background:#fff}.btn-outline:hover{background:#f5f5f7}
+.btn-light{background:#1d1d1f;color:#fff}.btn-light:hover{background:#333336}
+.pill,.status-pill{background:#fff;border:1px solid #d2d2d7;color:#424245}
+.visual{background:#fff;border:1px solid #e8e8ed;box-shadow:0 18px 50px rgba(0,0,0,.10);color:#1d1d1f;min-height:0}
+.hero-photo{width:100%;height:auto;max-height:330px;aspect-ratio:auto;object-fit:contain;background:#f5f5f7;border-radius:18px}
+.visual-top{color:#6e6e73}.live-dot{background:#34c759;box-shadow:0 0 0 5px rgba(52,199,89,.15)}
+.mission{background:#f5f5f7;border:1px solid #e8e8ed;color:#1d1d1f}
+.worker{background:#fbfbfd;border:1px solid #e8e8ed;color:#1d1d1f}
+.worker-icon{background:#e8f2fe;color:#0071e3}
+.panel-head{background:linear-gradient(180deg,#fff,#f5f5f7)}
+.panel-head .hero-copy{color:#6e6e73}
+.card{background:#fff;border-color:#e8e8ed;box-shadow:0 4px 20px rgba(0,0,0,.04)}
+.iconbox{background:#e8f2fe;color:#0071e3}
+.callout{background:#f0f7ff;border-color:#d6e9fd}
+.dark-band{background:#f5f5f7;color:#1d1d1f}
+.dark-band p{color:#424245}
+.step{background:#fff;border:1px solid #e8e8ed;color:#1d1d1f}
+.price-card{background:#fff;color:#1d1d1f;border:1px solid #e8e8ed;box-shadow:var(--shadow)}
+.site-footer{background:#f5f5f7;color:#6e6e73}
+.tab-photo{margin:0 0 30px}.tab-photo img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:24px;display:block;box-shadow:0 14px 44px rgba(0,0,0,.10)}
+.tab-photo figcaption{color:#6e6e73;font-size:13px;margin-top:10px;text-align:center}
+@media(max-width:600px){.hero{padding:44px 0 40px}.hero-photo{max-height:240px}.tab-photo img{max-height:260px;border-radius:18px}}
+
+/* Go-live 2026-12-30: Jack beginner + hybrid proof on white Apple base; no neon green/black chrome */
+:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
+.live-dot{background:#0071e3;box-shadow:0 0 0 5px rgba(0,113,227,.15)}
+.label.free{background:#e8f2fe;color:#0060c9}.pill.free{background:#e8f2fe;color:#0060c9;border-color:#c7e0fb}
+.plain-list{padding-left:20px;color:#424245;line-height:1.55}.plain-list li{margin:7px 0}
+.tab-photo img{object-fit:contain;background:#f5f5f7;max-height:440px}
+body{padding-bottom:76px}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(251,251,253,.92);backdrop-filter:blur(18px);border-top:1px solid rgba(0,0,0,.10);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sticky-cta-inner{max-width:1120px;margin:auto;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.sticky-cta .btn{padding:11px 18px}
+.modal-backdrop{position:fixed;inset:0;background:rgba(29,29,31,.45);display:none;align-items:center;justify-content:center;padding:20px;z-index:60}
+.modal-backdrop.open{display:flex}
+.modal{background:#fff;border-radius:22px;padding:28px;max-width:460px;width:100%;box-shadow:0 25px 90px rgba(0,0,0,.25);color:#1d1d1f}
+.modal h2{font-size:26px;margin:10px 0;letter-spacing:-.02em}.modal p{color:#424245;line-height:1.6}
+.modal-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+@media(max-width:600px){.sticky-cta .btn{flex:1;text-align:center;padding:11px 8px;font-size:13px}body{padding-bottom:92px}}
 </style>
-<noscript><style>.panel{display:block!important}.tabrail{display:none}</style></noscript></head>
+<noscript><style>.panel{display:block!important}.tabrail{display:none}</style></noscript><style>.pill{background:#fff;border:1px solid #d2d2d7;color:#424245}.pill.free{border-color:#b7e3c0;color:#1a7f37;background:#f2fbf4}.brand-mark{background:#fff}.footer-logo{border-radius:12px}</style><style>.mission strong,.price-card p,.step span,.worker small,.header-note{color:#424245!important}.price-card h2,.price-card h3,.step strong,.worker strong{color:#1d1d1f!important}:focus-visible{outline:3px solid #0071e3!important;outline-offset:2px}.label.free{background:#e6f4ea;color:#1a7f37}th{background:#f5f5f7}</style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="topline">
-    <a class="brand" href="#" data-tab-link="home" aria-label="CrewHull home"><span class="brand-mark"><img src="/icon-192.png" alt="" width="34" height="34"></span><span>Crew<em>Hull</em></span></a>
+    <a class="brand" href="#" data-tab-link="home" aria-label="CrewHull home"><span class="brand-mark"><img src="/icon-192.png" alt="CrewHull ship-and-dome logo" width="34" height="34"></span><span>Crew<em>Hull</em></span></a>
     <div class="header-note">Your AI. Your Crew. Your Work.</div>
   </div>
   <nav class="tabrail" role="tablist" aria-label="CrewHull sections">
@@ -173,29 +225,30 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
     <button class="tab" role="tab" id="tab-faq" aria-controls="panel-faq" aria-selected="false" data-tab="faq">FAQ</button>
   </nav>
 </header>
-<main id="main">
+<main id="main" tabindex="-1">
 <section class="panel active" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
   <div class="hero"><div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Are you ready to navigate your crew?</p>
-      <h1>Stop working <span class="accent">alone</span> with AI.</h1>
-      <p class="hero-copy">Own a crew that gets the work done — not one worker you have to supervise. CrewHull is being developed to organize specialized AI workers around one shared goal, from clear plan to coordinated work, review and documented result.</p>
-      <p class="hero-support">You set the direction. Your crew handles only authorized work. True100 vision: crew execution, owner direction, taste and essential approvals.</p>
+      <p class="eyebrow">A clearer way to work with AI · New to AI? Start here.</p>
+      <h1>One AI can help.<br><span class="accent">A crew can organize the work.</span></h1>
+      <p class="hero-copy">Rent a worker you supervise, or own a crew that finishes the job? CrewHull is designed to turn a big assignment into smaller jobs, give each job a clear responsibility, and check the work before you rely on it.</p>
+      <p class="hero-support">One chatbot answers — then you supervise, check, and finish it yourself. A crew splits the job, does the parts, and a separate checker reviews them, with receipts. You stay in control of important decisions. No AI jargon needed.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Get UNBOX free ↗</a>
-        <button class="btn btn-outline" data-go="how">See how it works</button>
+        <button class="btn btn-primary" type="button" data-soon="purchase">Own CrewHull 2.0 — $49 planned</button>
+        <a class="btn btn-outline" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Test free first: download UNBOX ↓</a>
       </div>
-      <div class="statusline"><span class="pill free">UNBOX Vol. 0.1 · Free today</span><span class="pill">CrewHull 2.0 · In development</span><span class="pill">Jan 3 target · Earned, not promised</span><span class="pill">$49 planned · Not for sale</span><span class="pill">Earned today: 0</span></div>
+      <p class="small" style="margin-top:12px">2.0 is not for sale yet and there are no advance sales — the button above opens the Coming Soon screen, not a checkout. Test the free UNBOX planner first so you can decide with evidence. <button class="inline-link" type="button" data-go="how" style="background:none;border:0;padding:0;cursor:pointer;font:inherit">See a real crew job ↓</button></p>
+      <div class="statusline"><span class="pill free">UNBOX Vol. 0.1 · Free today</span><span class="pill">CrewHull 2.0 · In development</span><span class="pill">Jan 3 target · Earned, not promised</span><span class="pill">$49 planned · Not for sale</span><span class="pill">No live crew seats</span><span class="pill">Earned today: 0</span></div>
     </div>
     <div class="visual" aria-label="Illustrative view of a coordinated project team">
-      <img class="hero-photo" src="/photo1-laptop-bright.webp" alt="CrewHull captain with glass laptop layers" width="1600" height="898"><div class="visual-top"><span><i class="live-dot"></i>Illustrative workroom</span><span>01 / Mission</span></div>
+      <img class="hero-photo" src="/photo1-laptop-bright.webp" alt="CrewHull captain illustration with glass laptop layers" width="1600" height="898"><div class="visual-top"><span><i class="live-dot"></i>Illustrative workroom</span><span>01 / Mission</span></div>
       <div class="mission"><small>Shared objective</small><strong>Turn an idea into a finished, checked project.</strong></div>
       <div class="worker-list">
         <div class="worker"><span class="worker-icon">P</span><span><b>Planner</b><small>Breaks the goal into clear tasks</small></span><span class="state">Plan</span></div>
         <div class="worker"><span class="worker-icon">W</span><span><b>Specialist</b><small>Completes an assigned task</small></span><span class="state">Build</span></div>
         <div class="worker"><span class="worker-icon">V</span><span><b>Verifier</b><small>Checks the work separately</small></span><span class="state">Review</span></div>
       </div>
-      <p class="small" style="color:#aebdb3;margin:15px 2px 0">Concept illustration only. The full autonomous crew is not currently available.</p>
+      <p class="small" style="margin:15px 2px 0">The captain. Concept illustration only — not a live product screenshot. The full crew is planned, not currently available.</p>
     </div>
   </div></div>
   <div class="section"><div class="wrap">
@@ -206,21 +259,41 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
       <article class="card"><div class="iconbox">03</div><h3>Check and record</h3><p>Review the result, identify what passed or failed, and keep a useful record of the work.</p></article>
     </div>
   </div></div>
-  <div class="section" style="padding-top:0"><div class="wrap"><div class="section-head"><p class="kicker">From planning a crew to owning one</p><h2>UNBOX plans. 2.0 is designed to operate.</h2></div><div class="scale-strip"><article class="card"><span class="label free">Available today</span><h3>UNBOX — free planner</h3><p>Job plan, crew blueprint, machine fit and approval gates. No live crew seats; you carry out instructions with compatible AI tools.</p></article><article class="card"><span class="label planned">In development</span><h3>CrewHull 2.0 — planned crew</h3><p>Seven roles, task queue, separate verifier, DONE receipts and owner gates. Not yet released; $49 planned, no advance sale.</p></article></div></div></div>
+  <div class="section" style="padding-top:0"><div class="wrap"><div class="section-head"><p class="kicker">From planning a crew to owning one</p><h2>UNBOX plans. 2.0 is designed to operate.</h2></div><p style="color:var(--muted);max-width:760px">The difference, in plain English: the free package helps you plan and coordinate work yourself. CrewHull 2.0 is planned to add a coordinated system with separate responsibilities built into the workflow.</p>
+<div class="scale-strip">
+<article class="card"><span class="label free">Available now</span><h3>UNBOX — Free</h3><p><b>$0.</b> A planning and instruction package. You are the project manager: you use compatible AI tools, guide the work, check the results, and keep the records.</p><ul class="plain-list"><li>One person coordinates the steps</li><li>You decide which AI tool does each task</li><li>You check the answers and finished work</li><li>You maintain project notes and progress</li><li>You handle problems and retries</li></ul><div class="actions"><a class="btn btn-outline" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Test UNBOX — free ↓</a></div></article>
+<article class="card"><span class="label planned">Planned — not available to buy</span><h3>CrewHull 2.0</h3><p><b>$49 one time, planned.</b> A coordinated AI work system, designed to reduce the step-by-step coordination you have to do — while you stay in control of important decisions.</p><ul class="plain-list"><li>Seven planned roles with distinct responsibilities</li><li>Work is divided and coordinated</li><li>A separate role checks the work</li><li>Project memory and activity records are planned</li><li>Safety controls and recovery are planned</li></ul><div class="actions"><button class="btn btn-primary" type="button" data-soon="purchase">Purchase CrewHull 2.0</button><button class="btn btn-outline" type="button" data-soon="details">Explore 2.0</button></div><p class="small" style="margin-top:12px">Coming soon. No payment or pre-order is being accepted.</p></article>
+</div>
+<div class="callout" style="margin-top:18px"><strong>What does “seven roles” mean?</strong><p>Think of a small team: one person organizes the job, others handle specific responsibilities, and someone checks the result. It does <b>not</b> mean seven times faster, seven times better, or guaranteed results. Those claims would need real test evidence.</p></div>
+<div class="callout" style="margin-top:14px"><strong>15-second version.</strong><p><b>Understand:</b> one worker = you supervise. A crew = job split, done, checked. <b>See it:</b> our crew built this website Dec 29–30 — receipts and failures are in Our Proof. <b>Try it:</b> free UNBOX plans your crew today; 2.0 to operate it is planned, not sold yet.</p><div class="actions"><button class="btn btn-outline" type="button" data-go="proof">See the receipts</button><button class="btn btn-outline" type="button" data-soon="interest">I’m interested in 2.0</button></div></div></div></div>
   <div class="dark-band"><div class="wrap">
     <p class="eyebrow">Start with what exists</p><h2>Try the method before you buy anything.</h2>
     <p>UNBOX Vol. 0.1 is a free planning and instruction package. Use it to organize a project and explore the CrewHull approach with compatible AI tools. No purchase is required.</p>
-    <div class="actions"><a class="btn btn-primary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download UNBOX free ↗</a><button class="btn btn-outline" data-go="two">See the 2.0 plan</button></div>
+    <div class="actions"><a class="btn btn-primary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download UNBOX free ↗</a><button class="btn btn-outline" type="button" data-soon="interest">Explore CrewHull 2.0 — planned $49</button></div>
   </div></div>
+<div class="section" style="padding-top:0"><div class="wrap"><figure class="tab-photo"><img src="/photo-home-crew.webp" alt="Illustration: a person at a desk with robot helpers in different roles. Text in image: One chat window isn't a whole crew. Different roles. One mission. Research. Build, Review. Verify. CrewHull." width="1200" height="675" loading="lazy"><figcaption>Planned roles, illustrated — not live seats. CrewHull 2.0 is in development; earned today: 0.</figcaption></figure></div></div>
 </section>
 
 <section class="panel" id="panel-how" role="tabpanel" aria-labelledby="tab-how" hidden>
   <div class="panel-head"><div class="wrap"><p class="kicker">How it works</p><h1>A team needs more than intelligence. It needs organization.</h1><p class="hero-copy">CrewHull is designed to coordinate specialized AI responsibilities around a shared objective. The planned architecture separates creation, checking, safety and record-keeping.</p></div></div>
-  <div class="content"><div class="wrap">
-    <div class="section-head"><p class="kicker">Seven planned roles</p><h2>Different jobs. One coordinated workflow.</h2><p>These describe the planned CrewHull 2.0 architecture. They are not a claim that a complete seven-role autonomous product is currently operational.</p></div>
+  <div class="content"><div class="wrap"><figure class="tab-photo"><img src="/photo-how.webp" alt="Illustration: captain robot in a glass laptop. Text in image: You set the mission. Your crew gets to work. Plan. Build. Verify. Report. CrewHull." width="1200" height="675" loading="lazy"><figcaption>Illustration of the planned workflow. The demonstration below is a real house job, not a live CrewHull 2.0 run.</figcaption></figure>
+    <div class="section-head"><p class="kicker">How it works · real demo</p><h2>A real assignment, end to end.</h2><p>House work, Dec 29–30, 2026 — our crew building our own site. This is <b>not</b> a customer CrewHull 2.0 run: 2.0 is planned. Owner-minutes and per-lane times: <b>unmeasured</b> — we won’t invent a number.</p></div>
+<div class="callout"><strong>The assignment</strong><p>Make CrewHull findable and understandable: a live site, free UNBOX one hop away, honest $49 / January 3 language — then a photo per tab, Apple-white not neon, the captain hero whole, and the ship logo.</p></div>
+<div class="grid-2" style="margin:18px 0">
+<article class="card"><h3>1 · Producer</h3><p>Split the job into lanes: site, UNBOX release, proof page, logo/icons, photos, email, discoverability.</p></article>
+<article class="card"><h3>2 · Crew</h3><p>crewhull.com went live Dec 29; free UNBOX Vol. 0.1 was published as a downloadable zip; this 8-tab site, its photos, captain hero and ship logo were staged Dec 30.</p></article>
+<article class="card"><h3>3 · Verifier — separate seat, internal crew</h3><p><b>Internal verification, not independent verification.</b> Website Doctor 100/100, PASS 27 on the live site Dec 29 (crew-reported). Defects found and shown: a preview missing 2 photos (FIX-FIRST 131/150 modelled, then fixed) and a white build with invisible text (FIX-FIRST 112/150 modelled, then fixed).</p></article>
+<article class="card"><h3>4 · Memory / Ledger</h3><p>The record book: lanes filed with modelled vs earned grades, defects preserved, not hidden.</p></article>
+<article class="card"><h3>5 · Safety</h3><p>$49 planned / not for sale, January 3 earned-not-promised, no live seats, no @crewhull.com address published (routing unproven), $0 spend.</p></article>
+<article class="card"><h3>6 · Recovery</h3><p>Site-not-live was debugged to live Dec 29; photo-stretch and invisible-text were fixed before publish. Still owed: discoverability proof (find-test 0/10 on record), screenshot proof, email arrival proof.</p></article>
+</div>
+<p style="color:var(--muted)">Supervision, honestly: Simon gave direction and taps (logo pick, captain edit, publish taps). Total owner-minutes: <b>unmeasured</b>.</p>
+<div class="actions" style="margin-bottom:34px"><button class="btn btn-outline" type="button" data-go="proof">Full receipts &amp; failures</button><button class="btn btn-outline" type="button" data-soon="demo">See the CrewHull 2.0 demonstration</button></div>
+<div class="section-head"><p class="kicker">A simple example</p><h2>What changes when the work is organized?</h2><p>Imagine you ask AI to help create a food blog. With UNBOX, you coordinate each step: ask AI to help make a plan, tell it what to write or research next, review the results yourself, and keep track of changes. In planned 2.0, a Producer turns your goal into a work plan, specialized workers handle assigned parts, a Verifier checks them, and Memory and Ledger preserve context and records — with Safety and Recovery planned for risks and failures. That is the intended design in plain language, not proof those 2.0 roles are operating today. Human review remains important.</p></div>
+<div class="section-head"><p class="kicker">Seven planned roles</p><h2>Different jobs. One coordinated workflow.</h2><p>These describe the planned CrewHull 2.0 architecture. They are not a claim that a complete seven-role autonomous product is currently operational.</p></div>
     <div class="grid-2">
       <article class="card role-card"><div class="iconbox">01</div><div><h3>Captain</h3><p>Mission coordinator. Receives owner direction, coordinates progress and reports earned status.</p></div></article>
-      <article class="card role-card"><div class="iconbox">02</div><div><h3>Verifier</h3><p>Independent checker. Checks completed work separately from its producer.</p></div></article>
+      <article class="card role-card"><div class="iconbox">02</div><div><h3>Verifier</h3><p>Checker in a different seat from the one that made the work — always. Internal crew today; not independent verification.</p></div></article>
       <article class="card role-card"><div class="iconbox">03</div><div><h3>Planner</h3><p>Organizer. Breaks objectives into tasks, dependencies and assignments.</p></div></article>
       <article class="card role-card"><div class="iconbox">04</div><div><h3>Builder</h3><p>Creator. Carries out assigned work and produces deliverables.</p></div></article>
       <article class="card role-card"><div class="iconbox">05</div><div><h3>Scout / Research</h3><p>Information finder. Gathers research and useful material for the mission.</p></div></article>
@@ -237,7 +310,7 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
       <div class="step"><b>05</b><strong>Ledger</strong><span>Results and activity are recorded.</span></div>
       <div class="step"><b>06</b><strong>Job complete</strong><span>The reviewed result is returned.</span></div>
     </div>
-    <p class="small" style="color:#aebdb3;margin-top:18px">This is the planned workflow, not a demonstration of a live autonomous crew.</p>
+    <p class="small" style="margin-top:18px">This is the planned workflow, not a demonstration of a live autonomous crew. Working today: free UNBOX planner and this house demo. Planned: the operating 2.0 crew — no live seats, earned today 0.</p>
   </div></div>
   <div class="section"><div class="wrap two-col">
     <div><p class="kicker">Owner stays in control</p><h2>Automation with clear boundaries.</h2><p class="intro">The objective is to automate authorized work while leaving important decisions with the owner. Spending money, signing into accounts, publishing content and deleting information require explicit authorization.</p></div>
@@ -247,7 +320,7 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 
 <section class="panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build" hidden>
   <div class="panel-head"><div class="wrap"><p class="kicker">What you can build</p><h1>One system. Many possibilities.</h1><p class="hero-copy">A website is just one example. CrewHull is designed around the objectives you choose and the work those objectives require.</p></div></div>
-  <div class="content"><div class="wrap">
+  <div class="content"><div class="wrap"><figure class="tab-photo"><img src="/photo-build.webp" alt="Illustration: glass laptop layers with a captain robot. Text in image: Them: Speed. Us: The finished job. Open brains. Any chip. CrewHull." width="1200" height="675" loading="lazy"><figcaption>“Open brains. Any chip” is a design goal, not a measured or tested compatibility claim — not every brain or chip is proven to work today.</figcaption></figure>
     <div class="grid-3">
       <article class="card"><div class="iconbox">⌘</div><h3>Websites & digital products</h3><p>Plan and develop websites, landing pages, online tools and digital products.</p></article>
       <article class="card"><div class="iconbox">✎</div><h3>Content & publishing</h3><p>Develop articles, scripts, books, videos and social content. Keep human approval in control of publishing.</p></article>
@@ -256,14 +329,14 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
       <article class="card"><div class="iconbox">$</div><h3>Financial administration</h3><p>Prepare budgets, organize bills and assemble financial documents. Financial transactions and spending remain under your control.</p></article>
       <article class="card"><div class="iconbox">✦</div><h3>Creative studio</h3><p>Coordinate video production, audio projects, graphics and other creative work.</p></article>
     </div>
-    <div class="callout"><strong>Have a different idea? Good.</strong><p>You choose the objective. The CrewHull vision is to organize the work around it. These are proposed applications, not currently available CrewHull services.</p></div>
+    <div class="callout"><strong>Have a different idea? Good.</strong><p>You choose the objective. The CrewHull vision is to organize the work around it. These are proposed applications, not currently available CrewHull services. Examples, not limits — and no guaranteed return. House exhibits are not customer proof.</p></div>
     <div class="actions"><button class="btn btn-light" data-go="unbox">Explore the free UNBOX package</button></div>
   </div></div>
 </section>
 
 <section class="panel" id="panel-tech" role="tabpanel" aria-labelledby="tab-tech" hidden>
   <div class="panel-head"><div class="wrap"><p class="kicker">Technology</p><h1>Flexible AI. Coordinated work. Your choice of resources.</h1><p class="hero-copy">CrewHull is being designed to work with different AI models and computing resources rather than depending permanently on one provider.</p></div></div>
-  <div class="content"><div class="wrap">
+  <div class="content"><div class="wrap"><figure class="tab-photo"><img src="/photo-tech.webp" alt="Illustration: a dry brain core wrapped in a protective glass hull" width="1200" height="675" loading="lazy"><figcaption>Flexible technology, fitted to your resources.</figcaption></figure>
     <div class="section-head"><p class="kicker">Design principles</p><h2>Built around practical choices.</h2></div>
     <div class="grid-3">
       <article class="card"><h3>Local-first where supported</h3><p>Keep suitable work and resources close to the user when the setup allows it.</p></article>
@@ -274,6 +347,7 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
       <article class="card"><h3>Human approval</h3><p>Require authorization for sensitive actions and consequential decisions.</p></article>
     </div>
     <hr>
+    <div class="callout" style="margin-bottom:28px"><strong>Plain-English gloss.</strong><p><b>Verifier</b> = a different seat that checks the work. <b>Ledger</b> = the record book of what passed, what failed, and why. <b>Thin / Hybrid / Fat</b> = one product; you elect how much runs where. UNBOX plans the crew today; CrewHull 2.0 is designed to operate it. Seven roles does not mean seven times faster — that has not been established. Third-party AI services, API use and computing may cost separately; final terms will be stated before any checkout.</p></div>
     <div class="section-head"><p class="kicker">Match resources to the job</p><h2>Three configuration approaches.</h2><p>Choose resources according to the project rather than spending more than the work requires.</p></div>
     <div class="grid-3">
       <article class="card"><span class="label">THIN</span><h3>Lightweight</h3><p>A smaller configuration for straightforward projects and limited resources.</p></article>
@@ -289,7 +363,6 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
       <div class="step"><b>04</b><strong>Verify</strong><span>Verifier checks the result.</span></div>
       <div class="step"><b>05</b><strong>Return</strong><span>Approved result is delivered.</span></div>
     </div>
-    <p class="small" style="color:#aebdb3;margin-top:18px">A prototype has been tested locally. Hosted services and production integrations are not yet available.</p>
   </div></div>
   <div class="section"><div class="wrap two-col">
     <div><p class="kicker">The touchdown experience</p><h2>Your crew works. You remain the captain.</h2><p class="intro">The long-term vision includes controlled browser access, approved file operations, integrity checks, system health monitoring, recovery after interruptions, activity records, permission management and an emergency stop.</p></div>
@@ -301,7 +374,7 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
   <div class="panel-head"><div class="wrap"><p class="kicker">Free product · Vol. 0.1</p><h1>Meet UNBOX. Your free starting point for CrewHull.</h1><p class="hero-copy">UNBOX is a project-planning and instruction package that helps you organize a project, choose an appropriate AI configuration and work through your first job.</p>
     <div class="actions"><a class="btn btn-light" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download UNBOX free ↗</a><a class="btn" style="background:white;color:var(--ink);border:1px solid var(--line)" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/tag/unbox-vol-0.1" target="_blank" rel="noopener">View official release ↗</a></div>
   </div></div>
-  <div class="content"><div class="wrap two-col">
+  <div class="content"><div class="wrap two-col"><figure class="tab-photo"><img src="/photo-unbox.webp" alt="Illustration: a person at a desk with several AI helpers. Text in image: Question what's next? Done. Next job. CrewHull." width="1200" height="675" loading="lazy"><figcaption>Start free: UNBOX is a user-supervised planner you run today — it does not provide an autonomous crew.</figcaption></figure>
     <div><p class="kicker">Inside the package</p><h2>A practical way to get started.</h2>
       <div class="faq-list">
         <details class="faq-item" open><summary>Project planning</summary><p>Organize the objective, tasks and next steps before you begin.</p></details>
@@ -317,15 +390,23 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
         <p class="fine">SHA-256: 901e7a83…151fe</p>
         <a class="btn btn-primary" style="width:100%;margin-top:8px" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Get the free package ↗</a>
       </div>
-      <div class="callout"><strong>What UNBOX does—and does not do</strong><p>UNBOX helps you plan and organize the work. You use the instructions and compatible AI tools to carry out the project. It does not currently provide an autonomous seven-role crew or automatically complete projects for you.</p></div>
+      <div class="actions" style="margin:18px 0"><a class="btn btn-primary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download free UNBOX (zip) ↓</a><button class="btn btn-outline" type="button" data-soon="interest">I’m interested in 2.0</button></div>
+<p class="small">Direct download, one hop. No purchase, no advance sale. Planned 2.0 price: $49 one time — not available to purchase yet. Start with a clear plan: UNBOX gives you a free way to plan and guide AI-assisted work, and you supervise compatible AI tools.</p>
+<div class="callout"><strong>What UNBOX does—and does not do</strong><p>UNBOX helps you plan and organize the work. You use the instructions and compatible AI tools to carry out the project. It does not currently provide an autonomous seven-role crew or automatically complete projects for you.</p></div>
     </div>
   </div></div>
 </section>
 
 <section class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
   <div class="panel-head"><div class="wrap"><p class="kicker">The planned next stage</p><h1>From project planning to coordinated execution.</h1><p class="hero-copy">UNBOX helps you organize your project. CrewHull 2.0 is being developed to take the next step: coordinating specialized AI workers to execute tasks, verify results, maintain project information and record completed work.</p></div></div>
-  <div class="content"><div class="wrap">
-    <div class="grid-2">
+  <div class="content"><div class="wrap"><figure class="tab-photo"><img src="/photo-two.webp" alt="Illustration: glass dome ship with a crew inside. Text in image: Them: Rent forever. Us: Own the crew. Local-first. No lock-in. CrewHull." width="1200" height="675" loading="lazy"><figcaption>“Local-first. No lock-in” are planned design goals for CrewHull 2.0, not features available today — 2.0 is in development and not for sale.</figcaption></figure>
+    <div class="callout" style="margin-bottom:22px"><strong>CrewHull 2.0 purchase screen</strong><p>The established 2.0 screen lives at <a class="inline-link" href="/crew-hull-2/">crewhull.com/crew-hull-2/</a> — $49 planned, not for sale, earned today 0, no advance sale. There is no live payment link and no checkout to complete today; that screen is where owning 2.0 will happen when it earns release.</p><div class="actions"><a class="btn btn-primary" href="/crew-hull-2/">Open the CrewHull 2.0 purchase screen →</a><button class="btn btn-outline" type="button" data-soon="purchase">Purchase CrewHull 2.0</button></div><p class="small" style="margin-top:12px">Coming soon. No payment or pre-order is being accepted.</p></div>
+<div class="grid-2" style="margin-bottom:22px">
+<article class="card"><span class="label planned">Own it when it earns release</span><h3>Why own 2.0?</h3><p>One worker means you supervise every job. Owning a crew means the jobs are split, checked, and recorded for you — your system, your work, no monthly rent for the crew itself. $49 planned, one time. January 3, 2027 is the target — earned, not promised. No live crew seats today.</p></article>
+<article class="card"><span class="label free">Test free first</span><h3>UNBOX $0 today</h3><p>Plan your crew free, learn the idea in plain language, and decide with evidence. 2.0 will be no-refund, so testing free first is the smart path — we would rather you be sure.</p><div class="actions"><a class="btn btn-outline" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download free UNBOX ↓</a></div></article>
+</div>
+<p style="color:var(--muted);margin-bottom:22px">2.0 earns its release: blind tests, internal clear, and the owner’s launch tap come before any charge. Final purchase terms will be clearly presented before checkout. Third-party AI services or computing, if you use them, may cost extra. Our push is honest: own the crew when it earns release — and we will not take your money before it is earned.</p>
+<div class="grid-2">
       <article class="card"><span class="label free">Available now</span><h2 style="font-size:30px;margin-top:14px">UNBOX Vol. 0.1</h2><p>Planning package. You use compatible AI tools and supervise the work.</p></article>
       <article class="card"><span class="label planned">In development</span><h2 style="font-size:30px;margin-top:14px">CrewHull 2.0</h2><p>Planned coordinated AI system with specialized workers, a separate verifier and integrated controls.</p></article>
     </div>
@@ -353,9 +434,20 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 
 <section class="panel" id="panel-proof" role="tabpanel" aria-labelledby="tab-proof" hidden>
   <div class="panel-head"><div class="wrap"><p class="kicker">Our proof</p><h1>Don't take our word for it. Examine the work.</h1><p class="hero-copy">Trust should come from evidence, not adjectives. Build it. Test it. Verify it. Show the evidence.</p></div></div>
-  <div class="content"><div class="wrap">
+  <div class="content"><div class="wrap"><figure class="tab-photo"><img src="/photo-proof.webp" alt="Illustration: a separate reviewer robot checking code produced by another seat. Text in image: CH reviews the code. Producer is not the verifier. Cache-first. Fewer tokens by design. CrewHull. Reviewer. Verified. Token Efficient." width="1200" height="675" loading="lazy"><figcaption>Producer is not the verifier. “Cache-first. Fewer tokens by design” is a design goal, not a measured token saving. Internal verification below is labelled not independent.</figcaption></figure>
     <div class="proof-meter"><div class="proof-zero">0</div><p><b>Earned today.</b><br>Current published product status: UNBOX Vol. 0.1 is available as a free planning package. CrewHull 2.0 remains in development. No 2.0 capabilities are being presented here as independently verified production features.</p></div>
-    <div class="section" style="padding-bottom:25px"><div class="section-head"><p class="kicker">What we measure</p><h2>Every claim gets a status.</h2></div>
+    <div class="section" style="padding-bottom:25px"><div class="section-head"><p class="kicker">Working vs planned</p><h2>Tested, failed, and still owed.</h2><p>As of Dec 30, 2026. Verification here is internal crew, separate from producers — <b>not independent verification</b>. Owner-minutes for the demo: unmeasured.</p></div>
+<div class="tablewrap"><table><thead><tr><th>Claim</th><th>Status</th></tr></thead><tbody>
+<tr><td>crewhull.com live Dec 29; Website Doctor 100/100 PASS 27</td><td>Tested (crew-reported)</td></tr>
+<tr><td>Free UNBOX Vol. 0.1 zip downloadable</td><td>Working today</td></tr>
+<tr><td>Previews: missing photos, invisible text</td><td>Failed verifier, then fixed — defects shown, not hidden</td></tr>
+<tr><td>Discoverability (stranger/AI find-test)</td><td>0/10 on record; still owed</td></tr>
+<tr><td>@crewhull.com email</td><td>Routing unproven — address not published</td></tr>
+<tr><td>CrewHull 2.0 operating crew, live seats</td><td>Planned — not working today</td></tr>
+<tr><td>Earned customer value</td><td>0</td></tr>
+</tbody></table></div>
+<div class="callout" style="margin-top:18px"><strong>Our promise:</strong><p>We separate what exists today from what is still being built, and we do not present planned features as proven results.</p></div></div>
+<div class="section" style="padding-bottom:25px"><div class="section-head"><p class="kicker">What we measure</p><h2>Every claim gets a status.</h2></div>
       <div class="grid-3">
         <article class="card"><span class="label">Prototype</span><h3>Working models</h3><p>Show what has been built and the conditions under which it runs.</p></article>
         <article class="card"><span class="label">Internal test</span><h3>Test results</h3><p>Record the test, its scope, the outcome and any known limitations.</p></article>
@@ -373,11 +465,18 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
     </div>
     <div class="dark-band" style="border-radius:24px"><p class="eyebrow">The 1,000-project vision</p><h2>Think bigger. Start smaller.</h2><p>Imagine experimenting with many small projects without building an entirely new organization around each one. Some ideas will fail. Some will teach us something useful. Others may grow into successful products. This is a long-term ambition—not a promise of financial results or a currently available feature.</p></div>
   </div></div>
+<div class="section" style="padding-top:0"><div class="wrap"><figure class="tab-photo"><img src="/photo-proof-afghan.webp" alt="Afghan Kabuli pulao from The Afghan Kitchen Table, a house publishing exhibit" width="1000" height="930" loading="lazy"><figcaption>Living proof exhibit: Afghan Kitchen Table — house work, not customer proof.</figcaption></figure></div></div>
 </section>
 
 <section class="panel" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq" hidden>
   <div class="panel-head"><div class="wrap"><p class="kicker">FAQ</p><h1>Questions, answered plainly.</h1><p class="hero-copy">The important details about what exists today, what is being developed and what it may cost.</p></div></div>
-  <div class="content"><div class="wrap faq-list">
+  <div class="content"><div class="wrap faq-list"><figure class="tab-photo"><img src="/photo-faq.webp" alt="Illustration: tiny glass hull world with a robot crew at sunset" width="1200" height="675" loading="lazy"><figcaption>You remain captain. The crew handles the work.</figcaption></figure>
+    <details class="faq-item"><summary>Do I need to be an AI expert?</summary><p>No. The goal is to make the work easier to organize. You will still need to give instructions, review results, and use compatible AI tools.</p></details>
+    <details class="faq-item"><summary>Does UNBOX do the work automatically?</summary><p>No. UNBOX is a free planning and instruction package. You supervise the work and use your chosen AI tools.</p></details>
+    <details class="faq-item"><summary>Is CrewHull 2.0 available now? Can I buy it?</summary><p>No. It is planned at a one-time price of $49, but it is not currently available to buy — no payment, pre-order, or advance sale is being accepted. The established purchase screen is <a class="inline-link" href="/crew-hull-2/">crewhull.com/crew-hull-2/</a>; January 3, 2027 is the target, earned not promised. Test free UNBOX first.</p></details>
+    <details class="faq-item"><summary>Will CrewHull make AI seven times faster?</summary><p>That has not been established. Seven refers to planned responsibilities, not a measured speed or quality improvement. Any performance claim should be backed by repeatable tests.</p></details>
+    <details class="faq-item"><summary>Will I have other costs?</summary><p>Possibly. Third-party AI providers, API usage, and computing can have separate costs depending on the tools and setup you choose.</p></details>
+    <details class="faq-item"><summary>Was this verified independently? How much supervision did the demo take?</summary><p>No — verifiers are internal crew, separate from producers, and we say so plainly. Simon directed and tapped; owner-minutes are unmeasured. Earned customer value today: 0, and there are no live crew seats.</p></details>
     <details class="faq-item"><summary>What exactly is CrewHull?</summary><p>CrewHull is a developing AI orchestration platform designed to organize specialized AI workers into coordinated teams that can perform tasks, verify results and maintain project records.</p></details>
     <details class="faq-item"><summary>Is CrewHull just another chatbot?</summary><p>No. Its long-term objective is to coordinate multiple specialized AI responsibilities rather than relying on a single conversational assistant.</p></details>
     <details class="faq-item"><summary>Can I use CrewHull today?</summary><p>You can download and use UNBOX Vol. 0.1 today. The autonomous CrewHull 2.0 system is still in development.</p></details>
@@ -396,9 +495,27 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 <footer class="site-footer"><div class="footer-inner">
   <div><img class="footer-logo" src="/icon-192.png" alt="CrewHull ship logo" width="44" height="44"><div class="footer-brand">CrewHull</div><div>Your AI. Your Crew. Your Work.</div><p class="small">A developing platform for coordinated AI-assisted work.</p></div>
   <div><div class="footer-links">
-    <a href="#" data-tab-link="home">Home</a><a href="#" data-tab-link="how">How It Works</a><a href="#" data-tab-link="build">What You Can Build</a><a href="#" data-tab-link="tech">Technology</a><a href="#" data-tab-link="unbox">UNBOX</a><a href="#" data-tab-link="two">CrewHull 2.0</a><a href="#" data-tab-link="proof">Our Proof</a><a href="#" data-tab-link="faq">FAQ</a>
-  </div><p class="small">UNBOX Vol. 0.1 is currently available as a free planning package. CrewHull 2.0 remains under development and is not available for purchase. Planned features, pricing intentions and modeled estimates are identified as such. Third-party services may have separate costs and terms.</p><p class="small">© 2026 CrewHull. Are you ready to navigate your crew?</p></div>
+    <a href="#" data-tab-link="home">Home</a><a href="#" data-tab-link="how">How It Works</a><a href="#" data-tab-link="build">What You Can Build</a><a href="#" data-tab-link="tech">Technology</a><a href="#" data-tab-link="unbox">UNBOX</a><a href="#" data-tab-link="two">CrewHull 2.0</a><a href="#" data-tab-link="proof">Our Proof</a><a href="#" data-tab-link="faq">FAQ</a><a href="/crew-hull-2/">2.0 purchase screen</a><a href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download UNBOX free</a>
+  </div><p class="small">UNBOX Vol. 0.1 is currently available as a free planning package. CrewHull 2.0 remains under development and is not available for purchase. Planned features, pricing intentions and modeled estimates are identified as such. Third-party services may have separate costs and terms.</p><p class="small">© 2026 CrewHull. Your AI. Your Crew. Your Work. Earned today: 0.</p></div>
 </div></footer>
+<div class="sticky-cta" aria-label="CrewHull choices"><div class="sticky-cta-inner">
+<button class="btn btn-primary" type="button" data-soon="purchase">Own 2.0 — $49 planned</button>
+<a class="btn btn-outline" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Test free: UNBOX ↓</a>
+</div></div>
+<div class="modal-backdrop" id="soon-modal" role="dialog" aria-modal="true" aria-labelledby="soon-title" aria-describedby="soon-desc soon-extra" hidden>
+  <div class="modal">
+    <span class="label planned" id="soon-label">Coming soon</span>
+    <h2 id="soon-title">CrewHull 2.0 is being built.</h2>
+    <p id="soon-desc">The product is not ready to purchase yet. We are keeping this button here so visitors can see what is planned. Planned price: $49 one time. January 3, 2027 is the target — earned, not promised. No payment or pre-order is being collected, and there is no live payment link.</p>
+    <p id="soon-extra">Want the more coordinated experience when it’s ready? See the established purchase screen, and test the free UNBOX planner first — 2.0 will be no-refund, so deciding with evidence is the smart path.</p>
+    <div class="modal-actions">
+      <a class="btn btn-primary" id="soon-primary" href="/crew-hull-2/">CrewHull 2.0 purchase screen →</a>
+      <a class="btn btn-outline" id="soon-tertiary" href="/crew-hull-2/" hidden>CrewHull 2.0 purchase screen →</a>
+      <a class="btn btn-outline" id="soon-secondary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" target="_blank" rel="noopener">Download UNBOX free ↓</a>
+      <button class="btn btn-outline" type="button" id="soon-close">Got it</button>
+    </div>
+  </div>
+</div>
 <script>
 (function(){
  const tabs=[...document.querySelectorAll('[role="tab"][data-tab]')];
@@ -425,7 +542,26 @@ hr{border:0;border-top:1px solid var(--line);margin:28px 0}
  });
  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>activate(b.dataset.go,false)));
  document.querySelectorAll('[data-tab-link]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();activate(a.dataset.tabLink,false)}));
- const hash=location.hash.slice(1);if(hash&&tabs.some(t=>t.dataset.tab===hash))activate(hash,false);
+ const skip=document.querySelector('.skip'),main=document.getElementById('main');
+ skip.addEventListener('click',e=>{e.preventDefault();main.focus({preventScroll:true});main.scrollIntoView({behavior:'smooth',block:'start'});});
+ const hash=location.hash.slice(1);if(hash&&hash!=='main')activate(tabs.some(t=>t.dataset.tab===hash)?hash:'home',false);
+ window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='main')return;activate(tabs.some(t=>t.dataset.tab===h)?h:'home',false);});
+ const modal=document.getElementById('soon-modal'),closeBtn=document.getElementById('soon-close');let lastFocus=null;
+ const soonLabel=document.getElementById('soon-label'),soonTitle=document.getElementById('soon-title'),soonDesc=document.getElementById('soon-desc'),soonExtra=document.getElementById('soon-extra'),soonPrimary=document.getElementById('soon-primary'),soonTertiary=document.getElementById('soon-tertiary');
+ const honest='Planned price: $49 one time. CrewHull 2.0 is not for sale yet, and January 3, 2027 is a target — earned, not promised. No payment or pre-order is being collected, and there is no live payment link.';
+ const soonVariants={
+  purchase:{label:'Coming soon — purchase',title:'CrewHull 2.0 is not for sale yet.',desc:'There is nothing to buy today and no checkout to complete. '+honest,extra:'See the established purchase screen for what owning 2.0 will mean, and test the free UNBOX planner first — 2.0 will be no-refund when released, so deciding with evidence is the smart path.',primaryText:'CrewHull 2.0 purchase screen \u2192',primaryHref:'/crew-hull-2/',tertiary:false},
+  interest:{label:'Interest — no sign-up taken here',title:'Interested in CrewHull 2.0?',desc:'This button does not collect your name, email, or any payment — there is no waitlist form on this page. '+honest,extra:'The honest next step today is evidence: test the free UNBOX planner, then check the established 2.0 purchase screen for the planned terms.',primaryText:'See the CrewHull 2.0 purchase screen \u2192',primaryHref:'/crew-hull-2/',tertiary:false},
+  details:{label:'Explore 2.0 — planned, not for sale',title:'Explore CrewHull 2.0 before it exists.',desc:'Start with the CrewHull 2.0 tab on this page for the planned roles, price, and limits. '+honest,extra:'The established purchase screen at crewhull.com/crew-hull-2/ is where owning 2.0 will happen when it earns release. Until then, test free UNBOX first.',primaryText:'Open the CrewHull 2.0 tab \u2192',primaryHref:'#two',tertiary:true},
+  demo:{label:'Demonstration — house job, not live 2.0',title:'See the demonstration receipts.',desc:'The demonstration is our crew building this website Dec 29\u201330, 2026, shown with its failures — it is not a live CrewHull 2.0 customer run. '+honest,extra:'Open Our Proof for the receipts, the working-vs-planned table, and what is still unproven. Earned today: 0.',primaryText:'See the proof and receipts \u2192',primaryHref:'#proof',tertiary:false}
+ };
+ function openSoon(e){const v=soonVariants[e.currentTarget.dataset.soon]||soonVariants.purchase;soonLabel.textContent=v.label;soonTitle.textContent=v.title;soonDesc.textContent=v.desc;soonExtra.textContent=v.extra;soonPrimary.textContent=v.primaryText;soonPrimary.href=v.primaryHref;soonTertiary.hidden=!v.tertiary;lastFocus=document.activeElement;modal.hidden=false;modal.classList.add('open');closeBtn.focus();}
+ function closeSoon(){modal.classList.remove('open');modal.hidden=true;if(lastFocus)lastFocus.focus();}
+ soonPrimary.addEventListener('click',e=>{const h=soonPrimary.getAttribute('href');if(h&&h.charAt(0)==='#'){e.preventDefault();lastFocus=null;closeSoon();activate(h.slice(1),true);}});
+ document.querySelectorAll('[data-soon]').forEach(b=>b.addEventListener('click',openSoon));
+ closeBtn.addEventListener('click',closeSoon);
+ modal.addEventListener('click',e=>{if(e.target===modal)closeSoon();});
+ document.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;if(e.key==='Escape')closeSoon();if(e.key==='Tab'){const f=[...modal.querySelectorAll('a[href],button')].filter(el=>!el.hidden);const first=f[0],last=f[f.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
 })();
 </script>
 </body>
