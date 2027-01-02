@@ -34,7 +34,7 @@ button{font:inherit}
 .brand-mark{width:34px;height:34px;border-radius:11px;background:var(--green);display:grid;place-items:center;color:var(--night);font-weight:950;font-size:18px}
 .brand span em{font-style:normal;color:var(--green)}
 .header-note{font-size:12px;color:#b8c8bd;letter-spacing:.12em;text-transform:uppercase}
-.tabrail{max-width:1180px;margin:auto;padding:0 18px 12px;display:flex;gap:7px;overflow-x:auto;scrollbar-width:thin}
+.tabrail{max-width:1180px;margin:auto;padding:0 18px 12px;display:flex;flex-wrap:wrap;gap:7px}
 .tab{border:1px solid transparent;background:transparent;color:#c7d1ca;padding:10px 14px;border-radius:999px;white-space:nowrap;cursor:pointer;font-size:13px;font-weight:650;transition:.18s}
 .tab:hover{background:rgba(255,255,255,.08);color:#fff}
 .tab[aria-selected="true"]{background:var(--green);color:var(--night)}
@@ -222,13 +222,13 @@ body{padding-bottom:76px}
   <nav class="tabrail" role="tablist" aria-label="CrewHull sections">
     <button class="tab" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" data-tab="home">Home</button>
     <button class="tab" role="tab" id="tab-how" aria-controls="panel-how" aria-selected="false" data-tab="how">How It Works</button>
-    <button class="tab" role="tab" id="tab-build" aria-controls="panel-build" aria-selected="false" data-tab="build">What You Can Build</button>
-    <button class="tab" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" data-tab="tech">Technology</button>
-    <button class="tab" role="tab" id="tab-unbox" aria-controls="panel-unbox" aria-selected="false" data-tab="unbox">UNBOX — Free</button>
+    <button class="tab" role="tab" id="tab-build" aria-controls="panel-build" aria-selected="false" data-tab="build">Build</button>
+    <button class="tab" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" data-tab="tech">Tech</button>
+    <button class="tab" role="tab" id="tab-unbox" aria-controls="panel-unbox" aria-selected="false" data-tab="unbox">UNBOX Free</button>
     <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" data-tab="two">CrewHull 2.0</button>
-    <button class="tab" role="tab" id="tab-proof" aria-controls="panel-proof" aria-selected="false" data-tab="proof">Our Proof</button>
+    <button class="tab" role="tab" id="tab-proof" aria-controls="panel-proof" aria-selected="false" data-tab="proof">Proof</button>
     <button class="tab" role="tab" id="tab-faq" aria-controls="panel-faq" aria-selected="false" data-tab="faq">FAQ</button>
-    <a class="tab purchase-button" href="https://buy.stripe.com/eVqaEWaoI36h1RA2Rv0kE01" data-purchase="main-navigation" style="background:#0875df;color:#fff;border-color:#0875df;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap">Buy 2.0 — $49 once</a>
+    <a class="tab purchase-button" href="https://buy.stripe.com/eVqaEWaoI36h1RA2Rv0kE01" data-purchase="main-navigation" style="background:#0875df;color:#fff;border-color:#0875df;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap">Buy $49</a>
   </nav>
 </header>
 <main id="main" tabindex="-1">
@@ -277,7 +277,7 @@ body{padding-bottom:76px}
     <p>UNBOX Vol. 0.1 is a free planning and instruction package. Use it to organize a project and explore the CrewHull approach with compatible AI tools. No purchase is required.</p>
     <div class="actions"><a class="btn btn-primary" href="https://github.com/ssdarwich2026-pixel/crewhull-preview/releases/download/unbox-vol-0.1/crewhull-unbox-free-drop-vol-0-1.zip" rel="noopener">Download UNBOX free ↗</a><a class="btn btn-outline purchase-button" href="https://buy.stripe.com/eVqaEWaoI36h1RA2Rv0kE01" data-purchase="pricing">Buy CrewHull 2.0 — $49 once · 14-day refund</a></div>
   </div></div>
-</section>
+<div class="section" style="padding-top:28px"><div class="section-head"><p class="kicker">Proof of work</p><h2>Five food blogs, built by crew, live today.</h2><p>House work, shown plainly — not customer testimonials. Kitchen tests are still pending on these, and we label that instead of hiding it. This is what a coordinated crew ships.</p></div><div class="grid-3"><article class="card"><h3>Afghan Kitchen Table</h3><p>Kabuli pulao, mantu, bolani and more — recipes, collections and guides.</p><p style="margin-top:12px"><a class="inline-link" href="https://theafghankitchentable.blogspot.com/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>West African Kitchen</h3><p>Jollof, egusi, suya and groundnut stew — built and published by crew.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/west-african-kitchen/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>Chinese Kitchen</h3><p>Dumplings, noodles and stir-fries — 15 pages, 50 house illustrations.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/chinese-kitchen/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>Nigerian Table</h3><p>Party jollof, pepper soup and puff puff — crew-built and live.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/nigerian-table/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>Levantine Table</h3><p>Hummus, falafel, tabbouleh and fattoush — crew-built and live.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/levantine-table/" rel="noopener">Visit the blog ↗</a></p></article></div></div></section>
 
 <section class="panel" id="panel-how" role="tabpanel" aria-labelledby="tab-how" hidden>
   <div class="panel-head"><div class="wrap"><p class="kicker">How it works</p><h1>A team needs more than intelligence. It needs organization.</h1><p class="hero-copy">CrewHull coordinates specialized AI responsibilities around a shared objective. The pack separates creation, checking, safety and record-keeping into distinct seats you assign to your own AI tools.</p></div></div>
@@ -473,13 +473,7 @@ body{padding-bottom:76px}
       </div>
     </div>
     <div class="callout"><strong>Our standard</strong><p>Never describe an internal test as independent verification. Never describe a prototype as production-ready. Never describe a future feature as currently operational.</p></div>
-    <div class="section" style="padding-top:28px"><div class="section-head"><p class="kicker">Living examples</p><h2>See work beyond the pitch.</h2></div>
-      <div class="grid-2">
-        <article class="card"><h3>CrewHull website</h3><p>The website itself is one example of the development work.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/" rel="noopener">Visit crewhull.com ↗</a></p></article>
-        <article class="card"><h3>Afghan Kitchen Table</h3><p>A digital publishing example developed as part of the broader project work.</p><p style="margin-top:12px"><a class="inline-link" href="https://theafghankitchentable.blogspot.com/" rel="noopener">Visit the food blog ↗</a></p></article>
-      </div>
-    </div>
-    <div class="dark-band" style="border-radius:24px"><p class="eyebrow">The 1,000-project vision</p><h2>Think bigger. Start smaller.</h2><p>Imagine experimenting with many small projects without building an entirely new organization around each one. Some ideas will fail. Some will teach us something useful. Others may grow into successful products. This is a long-term ambition—not a promise of financial results or a currently available feature.</p></div>
+    <div class="section" style="padding-top:28px"><div class="section-head"><p class="kicker">Proof of work</p><h2>Five food blogs, built by crew, live today.</h2><p>House work, shown plainly — not customer testimonials. Kitchen tests are still pending on these, and we label that instead of hiding it. This is what a coordinated crew ships.</p></div><div class="grid-3"><article class="card"><h3>Afghan Kitchen Table</h3><p>Kabuli pulao, mantu, bolani and more — recipes, collections and guides.</p><p style="margin-top:12px"><a class="inline-link" href="https://theafghankitchentable.blogspot.com/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>West African Kitchen</h3><p>Jollof, egusi, suya and groundnut stew — built and published by crew.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/west-african-kitchen/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>Chinese Kitchen</h3><p>Dumplings, noodles and stir-fries — 15 pages, 50 house illustrations.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/chinese-kitchen/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>Nigerian Table</h3><p>Party jollof, pepper soup and puff puff — crew-built and live.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/nigerian-table/" rel="noopener">Visit the blog ↗</a></p></article><article class="card"><h3>Levantine Table</h3><p>Hummus, falafel, tabbouleh and fattoush — crew-built and live.</p><p style="margin-top:12px"><a class="inline-link" href="https://crewhull.com/levantine-table/" rel="noopener">Visit the blog ↗</a></p></article></div></div><div class="dark-band" style="border-radius:24px"><p class="eyebrow">The 1,000-project vision</p><h2>Think bigger. Start smaller.</h2><p>Imagine experimenting with many small projects without building an entirely new organization around each one. Some ideas will fail. Some will teach us something useful. Others may grow into successful products. This is a long-term ambition—not a promise of financial results or a currently available feature.</p></div>
   </div></div>
 <div class="section" style="padding-top:0"><div class="wrap"><figure class="tab-photo"><img src="/photo-proof-afghan.webp" alt="Afghan Kabuli pulao from The Afghan Kitchen Table, a house publishing exhibit" width="1000" height="930" loading="lazy"><figcaption>Living proof exhibit: Afghan Kitchen Table — house work, not customer proof.</figcaption></figure></div></div>
 </section>
